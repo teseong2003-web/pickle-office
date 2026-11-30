@@ -157,7 +157,7 @@ rooms.append("".join(g))
 
 # 2) 다목적 회의실 ──────────────────────────────────────
 B = (12, 140, 184, 164)
-CX, CY = 104, 228
+CX, CY = 104, 232
 g = [rect(*B, 11, F_MEET),
      txt(B[0] + 9, B[1] + 12.5, "다목적 회의실", 6.6, LABEL, halo=F_MEET),
      rect(106, 143, 74, 7, 2, WHITE, "#E2D3BB", .8),
@@ -178,7 +178,7 @@ import math
 MEET = []
 for k in range(11):
     t = math.radians(90 + k * 360 / 11)
-    MEET.append((round(CX + 76 * math.cos(t), 1), round(CY - 54 * math.sin(t), 1)))
+    MEET.append((round(CX + 76 * math.cos(t), 1), round(CY - 48 * math.sin(t), 1)))
 for (cx, cy) in MEET:
     g.append(chair(cx, cy, 6.8))
 g.append(plant(184, 296, .7))

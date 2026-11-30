@@ -307,7 +307,6 @@ g = [rect(*F, 11, F_GUEST),
           transform="rotate(-6 324.5 341)"),
      path("M320 339h9 M320 342h6", stroke="#B9A263", sw=.8, op=.9),
      plant(340, 420, .52)]
-g.append(txt(322, 404, "대충", 5.2, "#C3A374", "middle", 700, halo=F_GUEST))
 rooms.append("".join(g))
 
 # ── 조립 ─────────────────────────────────────────────────

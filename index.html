@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>피클 AI 사무실</title>
+
+<meta name="description" content="피클 AI 사무실 · 매일 돌아가는 정기 작업 현황판">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#15233c">
+<meta name="color-scheme" content="light">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="피클 사무실">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="icon" href="favicon.ico" sizes="any">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app" id="app">
+
+  <header class="top">
+    <div class="top-row">
+      <div class="brand">
+        <img class="brand-mark" src="assets/boss.webp" alt="" width="40" height="40">
+        <div>
+          <p class="brand-tag">PICKLE AI OFFICE</p>
+          <h1 id="title">피클 AI 사무실</h1>
+        </div>
+      </div>
+      <button class="refresh" id="refresh" type="button" aria-label="새로고침">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.6 6.2M20 5.5V11h-5.5"/></svg>
+      </button>
+    </div>
+
+    <p class="date" id="date">오늘의 결산</p>
+
+    <div class="progress">
+      <div class="progress-head">
+        <p class="count"><b id="done-count">–</b><span id="total-count"> / –</span><em>완료</em></p>
+        <p class="stamp" id="stamp"></p>
+      </div>
+      <div class="bar" role="progressbar" aria-label="완료 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar">
+        <i id="bar-fill"></i>
+      </div>
+      <p class="mix" id="mix"></p>
+    </div>
+  </header>
+
+  <main class="body" id="content" aria-live="polite">
+    <div class="skeleton" id="skeleton">
+      <div class="sk sk-hero"></div>
+      <div class="sk sk-card"></div>
+      <div class="sk sk-card"></div>
+      <div class="sk sk-card"></div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="legend">
+      <span><i class="dot done"></i>완료</span>
+      <span><i class="dot running"></i>진행중</span>
+      <span><i class="dot waiting"></i>대기</span>
+      <span><i class="dot failed"></i>실패</span>
+    </div>
+    <p class="foot-line" id="footer">피클 AI 사무실 · 매일 밤 9시 자동 결산</p>
+    <button class="install" id="install" type="button" hidden>홈 화면에 추가</button>
+    <p class="install-hint" id="install-hint" hidden>크롬 우측 상단 ⋮ → <b>홈 화면에 추가</b></p>
+  </footer>
+
+</div>
+
+<template id="team-tpl">
+  <article class="card">
+    <div class="card-head">
+      <div class="avatar"><img alt="" width="56" height="56" loading="lazy" decoding="async"></div>
+      <div class="who">
+        <span class="no"></span>
+        <h2 class="name"></h2>
+        <p class="role"></p>
+      </div>
+      <span class="pill"></span>
+    </div>
+    <p class="kicker">오늘 결과</p>
+    <ul class="result"></ul>
+    <p class="next"><i></i><span></span></p>
+  </article>
+</template>
+
+<script src="app.js" defer></script>
+</body>
+</html>

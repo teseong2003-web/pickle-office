@@ -227,8 +227,8 @@
       { id: 'meet10', x: 145.1, y: 182.6 },
     ],
     cafe: [
-      { id: 'cafe0', x: 286, y: 176 }, { id: 'cafe1', x: 286, y: 198 },
-      { id: 'cafe2', x: 286, y: 221 },
+      { id: 'cafe0', x: 286, y: 180 }, { id: 'cafe1', x: 286, y: 202 },
+      { id: 'cafe2', x: 286, y: 224 },
     ],
     lounge: [
       { id: 'sofa0', x: 50, y: 364 }, { id: 'sofa1', x: 92, y: 364, bly: 18 },
@@ -243,7 +243,8 @@
   };
   const ZONES = ['desk', 'meet', 'cafe', 'lounge', 'play', 'guest'];
   const ZONE_OF = {};
-  ZONES.forEach((z) => SEATS[z].forEach((s) => { ZONE_OF[s.id] = z; }));
+  const SEAT_BY_ID = {};
+  ZONES.forEach((z) => SEATS[z].forEach((s) => { ZONE_OF[s.id] = z; SEAT_BY_ID[s.id] = s; }));
 
   // 팀별 말풍선 낱말 (data.json 상태에 맞춰 조합)
   const WORDS = {
@@ -377,9 +378,15 @@
 
     function planCafe() {
       reset();
-      const order = ['cafe', 'cafe', 'cafe', 'lounge', 'lounge', 'lounge', 'lounge', 'lounge',
-                     'play', 'play', 'play'];
-      actors.forEach((a, i) => { a.seat = take(order[i] || 'lounge') || anyFree(); });
+      // 카페 바는 두 명만(스툴 간격이 좁아 말풍선이 겹친다) · 게스트는 자기 구석에 남는다
+      const order = ['cafe0', 'cafe2', 'sofa0', 'sofa1', 'arm0', 'pouf0', 'cush0',
+                     'arcade0', 'bean0', 'shelf0', 'guest0'];
+      actors.forEach((a, i) => {
+        const id = order[i];
+        let seat = null;
+        if (id && !used.has(id)) { used.add(id); seat = SEAT_BY_ID[id]; }
+        a.seat = seat || anyFree();
+      });
     }
 
     /* 말풍선 */

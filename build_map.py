@@ -213,7 +213,7 @@ g = [rect(*C, 11, F_CAFE), rect(C[0], C[1], C[2], C[3], 11, "url(#tile)"),
      rect(324, 214, 5.6, 5, 1.2, WHITE, "#E3D6C0", .7),
      rect(324, 214, 5.6, 1.6, .6, "#EFE3CE"),
      plant(212, 220, .62)]
-for cy in (176, 198, 221):
+for cy in (180, 202, 224):
     g.append(circ(286, cy + 1, 7.4, "#C79F6B", op=.5))
     g.append(circ(286, cy, 7.2, "#D7A06F"))
     g.append(circ(286, cy, 4.8, "#F0CFA9"))

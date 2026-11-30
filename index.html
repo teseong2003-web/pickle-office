@@ -57,13 +57,43 @@
     </div>
   </header>
 
-  <main class="body" id="content" aria-live="polite">
-    <div class="skeleton" id="skeleton">
-      <div class="sk sk-hero"></div>
-      <div class="sk sk-card"></div>
-      <div class="sk sk-card"></div>
-      <div class="sk sk-card"></div>
+  <main class="body">
+
+    <!-- ── 탑뷰 사무실 ─────────────────────────────── -->
+    <section class="office" aria-labelledby="office-title">
+      <div class="office-head">
+        <div class="office-title-wrap">
+          <span class="office-flag">LIVE</span>
+          <h2 id="office-title">탑뷰 사무실</h2>
+        </div>
+        <p class="office-state" id="office-state"><i></i><span>근무 중</span></p>
+      </div>
+
+      <div class="map" id="map">
+        <img class="map__art" src="map.svg" alt="피클 AI 사무실 평면도 · 오픈형 사무실, 다목적 회의실, 셀프카페, 놀이공간, 사랑방, 게스트 구석"
+             width="360" height="452" decoding="async">
+        <div class="map__actors" id="actors"></div>
+        <p class="map__toast" id="toast" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="map-actions" role="group" aria-label="사무실 인터랙션">
+        <button type="button" class="ma" id="act-meeting" aria-pressed="false"><span class="ma__ico">📣</span>회의 소집</button>
+        <button type="button" class="ma" id="act-cafe" aria-pressed="false"><span class="ma__ico">☕</span>카페 휴식</button>
+        <button type="button" class="ma is-on" id="act-work" aria-pressed="true"><span class="ma__ico">💼</span>업무 복귀</button>
+      </div>
+
+      <p class="map-hint">캐릭터를 누르면 아래 카드로 이동해요</p>
+    </section>
+
+    <div class="list" id="content" aria-live="polite">
+      <div class="skeleton" id="skeleton">
+        <div class="sk sk-hero"></div>
+        <div class="sk sk-card"></div>
+        <div class="sk sk-card"></div>
+        <div class="sk sk-card"></div>
+      </div>
     </div>
+
   </main>
 
   <footer class="foot">

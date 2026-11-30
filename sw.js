@@ -1,11 +1,12 @@
 /* 피클 AI 사무실 · 서비스 워커
    껍데기(index/styles/app/아이콘)는 미리 받아두고, data.json 은 항상 네트워크 우선. */
 
-const VERSION = 'pickle-office-v1';
+const VERSION = 'pickle-office-v2';
 const SHELL = [
   './',
   'index.html',
   'styles.css',
+  'map.svg',
   'app.js',
   'manifest.json',
   'assets/boss.webp',

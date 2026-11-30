@@ -272,7 +272,7 @@ h1{font-size:20px;font-weight:900;letter-spacing:-.4px;margin-top:3px;line-heigh
 
 .actor__bubble{
   position:absolute;left:0;bottom:calc(var(--u) * (33 + var(--bly, 0)));
-  transform:translateX(-50%);
+  transform:translateX(calc(-50% + var(--bx, 0px)));
   background:#fffdf8;color:#5b4526;
   border:1px solid #f1e2c9;border-radius:999px;
   font-size:max(8.5px, calc(var(--u) * 6.9));font-weight:800;line-height:1.15;
@@ -281,7 +281,7 @@ h1{font-size:20px;font-weight:900;letter-spacing:-.4px;margin-top:3px;line-heigh
   pointer-events:none;transition:background .2s,color .2s,border-color .2s;
 }
 .actor__bubble::after{
-  content:"";position:absolute;left:50%;bottom:-3.4px;width:6px;height:6px;
+  content:"";position:absolute;left:calc(50% - var(--bx, 0px));bottom:-3.4px;width:6px;height:6px;
   background:inherit;border-right:1px solid #f1e2c9;border-bottom:1px solid #f1e2c9;
   transform:translateX(-50%) rotate(45deg);border-radius:0 0 2px 0;
 }

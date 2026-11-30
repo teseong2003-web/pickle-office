@@ -427,11 +427,28 @@
       a.zone = ZONE_OF[seat.id];
       a.el.style.setProperty('--bly', String(seat.bly || 0));
       a.moving = moving;
+      requestAnimationFrame(() => clampBubble(a));
     }
 
     function say(a, text) {
       if (a.bubble.textContent !== text) a.bubble.textContent = text;
       a.bubble.hidden = !text;
+      requestAnimationFrame(() => clampBubble(a));
+    }
+
+    // 지도 가장자리에서 말풍선이 잘리지 않게 살짝 밀어 준다
+    function clampBubble(a) {
+      const b = a.bubble;
+      if (!a.seat || b.hidden || !b.textContent) return;
+      const mapW = el.map.clientWidth || 0;
+      const half = b.offsetWidth / 2;
+      if (!mapW || !half) return;
+      const cx = a.seat.x * unit;
+      const pad = 5;
+      let shift = 0;
+      if (cx - half < pad) shift = pad - (cx - half);
+      else if (cx + half > mapW - pad) shift = (mapW - pad) - (cx + half);
+      b.style.setProperty('--bx', `${shift.toFixed(1)}px`);
     }
 
     function applySeats({ animate = true, stagger = true } = {}) {
@@ -604,6 +621,7 @@
         a.el.style.transform = `translate3d(${a.seat.x * unit}px, ${a.seat.y * unit}px, 0)`;
         a.el.style.transitionDuration = keep;
       });
+      requestAnimationFrame(() => actors.forEach(clampBubble));
     }
 
     /* AI 동료는 가끔 다른 자리로 총총 */

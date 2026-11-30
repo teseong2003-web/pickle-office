@@ -239,7 +239,7 @@
       { id: 'arcade0', x: 228, y: 296 }, { id: 'shelf0', x: 321, y: 294 },
       { id: 'bean0', x: 272, y: 300, bly: 20 },
     ],
-    guest: [{ id: 'guest0', x: 302, y: 386 }],
+    guest: [{ id: 'guest0', x: 302, y: 380 }],
   };
   const ZONES = ['desk', 'meet', 'cafe', 'lounge', 'play', 'guest'];
   const ZONE_OF = {};
@@ -359,7 +359,7 @@
     function planWork() {
       reset();
       if (boss) boss.seat = take('desk');
-      const doneTurn = ['cafe', 'play', 'cafe', 'play', 'cafe'];
+      const doneTurn = ['cafe', 'play', 'play', 'cafe', 'cafe'];
       teams.forEach((a) => {
         let s = null;
         if (a.status === 'running' || a.status === 'failed') s = take('desk');

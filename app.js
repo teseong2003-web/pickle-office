@@ -237,7 +237,7 @@
     ],
     play: [
       { id: 'arcade0', x: 228, y: 296 }, { id: 'shelf0', x: 321, y: 294 },
-      { id: 'bean0', x: 272, y: 300 },
+      { id: 'bean0', x: 272, y: 300, bly: 20 },
     ],
     guest: [{ id: 'guest0', x: 302, y: 386 }],
   };
@@ -295,10 +295,7 @@
     '커피 충전 중 ☕', '창밖 보는 중 🌤', '구경 중 👀',
   ];
 
-  const MEET_CHATTER = [
-    '회의 중 🗣', '자료 공유 중 📊', '안건 정리 중 📝', '의견 모으는 중 💬',
-    '일정 조율 중 🗓', '역할 나누는 중 🤝',
-  ];
+  const MEET_CHATTER = ['🗣', '💬', '📊', '📝', '🗓', '🤝', '💡', '✅'];
 
   function aiSvg(p) {
     return `<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
@@ -388,9 +385,9 @@
     /* 말풍선 */
     function bubbleFor(a) {
       if (mode === 'meeting') {
-        if (a === boss) return '회의 진행 중 📣';
-        if (a.guest) return '구경 중 👀';
-        return a.meta || '회의 중 🗣';
+        if (a === boss) return '📣';
+        if (a.guest) return '👀';
+        return a.meta || '🗣';
       }
       if (mode === 'cafe') return a.guest ? '구경 중 👀' : a.restText;
       if (a.kind === 'ai') return (a.zone && a.zoneText[a.zone]) || a.zoneText.desk;

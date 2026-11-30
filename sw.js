@@ -2,13 +2,13 @@
    원칙: 온라인일 때는 **항상 네트워크가 이긴다** (배포 직후 폰에서도 바로 새 화면).
    네트워크가 없을 때만 마지막으로 받아 둔 사본을 쓰고, data.json 은 늘 네트워크 우선. */
 
-const VERSION = 'pickle-office-v6';
+const VERSION = 'pickle-office-v7';
 const SHELL = [
   './',
   'index.html',
-  'styles.css',
-  'map.svg',
-  'app.js',
+  'styles.css?v=7',
+  'map.svg?v=7',
+  'app.js?v=7',
   'manifest.json',
   'assets/boss.webp',
   'assets/noctura.webp',

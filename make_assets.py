@@ -28,6 +28,7 @@ AVATARS = {
     "avatar-05-tistory.png": "tistory",
     "avatar-06-coupang.png": "coupang",
     "avatar-07-naverpay.png": "naverpay",
+    "avatar-08-ktwist.png": "ktwist",
 }
 
 

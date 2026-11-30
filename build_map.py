@@ -173,11 +173,11 @@ g = [rect(*B, 11, F_MEET),
      circ(CX - 2, CY, 3.2, LEAF), circ(CX - 5, CY - 1, 2.3, LEAF_2),
      rect(CX + 6, CY - 3, 7, 5.4, 1, WHITE),
      circ(CX + 15.4, CY - .4, 1.8, "#E38B6B")]
-# 원탁 11석
+# 원탁 13석 (팀 8 + AI 동료 3 + 손님 1 = 13명까지 앉는다)
 import math
 MEET = []
-for k in range(11):
-    t = math.radians(90 + k * 360 / 11)
+for k in range(13):
+    t = math.radians(90 + k * 360 / 13)
     MEET.append((round(CX + 76 * math.cos(t), 1), round(CY - 48 * math.sin(t), 1)))
 for (cx, cy) in MEET:
     g.append(chair(cx, cy, 6.8))

@@ -219,12 +219,13 @@
       { id: 'desk2', x: 220, y: 94 }, { id: 'desk3', x: 300, y: 94 },
     ],
     meet: [
-      { id: 'meet0', x: 104, y: 184 }, { id: 'meet1', x: 62.9, y: 191.6, bly: 20 },
-      { id: 'meet2', x: 34.9, y: 212.1 }, { id: 'meet3', x: 28.8, y: 238.8, bly: 20 },
-      { id: 'meet4', x: 46.6, y: 263.4 }, { id: 'meet5', x: 82.6, y: 278.1, bly: 20 },
-      { id: 'meet6', x: 125.4, y: 278.1 }, { id: 'meet7', x: 161.4, y: 263.4, bly: 20 },
-      { id: 'meet8', x: 179.2, y: 238.8 }, { id: 'meet9', x: 173.1, y: 212.1, bly: 20 },
-      { id: 'meet10', x: 145.1, y: 191.6 },
+      { id: 'meet0', x: 104, y: 184 }, { id: 'meet1', x: 68.7, y: 189.5, bly: 20 },
+      { id: 'meet2', x: 41.5, y: 204.7 }, { id: 'meet3', x: 28.6, y: 226.2, bly: 20 },
+      { id: 'meet4', x: 32.9, y: 249 }, { id: 'meet5', x: 53.6, y: 267.9, bly: 20 },
+      { id: 'meet6', x: 85.8, y: 278.6 }, { id: 'meet7', x: 122.2, y: 278.6, bly: 20 },
+      { id: 'meet8', x: 154.4, y: 267.9 }, { id: 'meet9', x: 175.1, y: 249, bly: 20 },
+      { id: 'meet10', x: 179.4, y: 226.2 }, { id: 'meet11', x: 166.5, y: 204.7, bly: 20 },
+      { id: 'meet12', x: 139.3, y: 189.5 },
     ],
     cafe: [
       // 가운데(cafe1)는 말풍선이 붙으므로 마지막 순서 (세 명일 때만 쓴다)
@@ -256,10 +257,11 @@
     '05': { work: '글 작성', done: '글 발행 완료', wait: '18:30 대기' },
     '06': { work: '특가 스캔', done: '스캔 완료', wait: '스캔 대기' },
     '07': { work: '적립 확인', done: '적립 완료', wait: '적립 대기' },
+    '08': { work: '밈 쇼츠 편집', done: '쇼츠 공개 완료', wait: '19:00 대기' },
   };
   const SHORT = {
     '01': '피클 총괄', '02': 'NOCTURA', '03': '카페 녹턴', '04': 'Seoul Snap',
-    '05': '티스토리', '06': '쿠팡 특가', '07': '네이버페이',
+    '05': '티스토리', '06': '쿠팡 특가', '07': '네이버페이', '08': 'K-Twist',
   };
 
   // AI 동료 캐릭터 (사무실 컨셉 멤버 · 실제 모델 정보와 무관한 UI 캐릭터)
@@ -379,9 +381,9 @@
 
     function planCafe() {
       reset();
-      // 카페 바는 두 명만(스툴 간격이 좁아 말풍선이 겹친다) · 게스트는 자기 구석에 남는다
-      const order = ['cafe0', 'cafe1', 'cafe2', 'sofa0', 'sofa1', 'arm0', 'pouf0',
-                     'arcade0', 'bean0', 'shelf0', 'guest0'];
+      // 12명이 흩어진다: 카페 3 · 사랑방 5 · 놀이공간 3 · 게스트 1 (말풍선이 겹치는 가운데 스툴 cafe1은 마지막)
+      const order = ['cafe0', 'cafe2', 'sofa0', 'sofa1', 'arm0', 'pouf0', 'cush0',
+                     'arcade0', 'bean0', 'shelf0', 'cafe1', 'guest0'];
       actors.forEach((a, i) => {
         const id = order[i];
         let seat = null;

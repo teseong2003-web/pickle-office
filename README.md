@@ -18,18 +18,20 @@
 | `assets/*.webp` | 팀 캐릭터 아바타 192px |
 | `icons/*` · `favicon.ico` | 앱 아이콘 (192/512/maskable/apple-touch) |
 | `sync_data.py` | 원본 → 공개용 `data.json` 변환 + 민감정보 검사 |
+| `deploy.sh` | 공개용 변환 → 커밋 → push → Pages 시도 → 배포 확인을 한 번에 |
+| `verify.py` | 공개 주소가 200으로 열리고 `data.json` 이 최신인지 확인 |
 | `make_assets.py` | 아바타·아이콘 재생성 (원본 캐릭터가 바뀔 때만) |
 
 ## 매일 갱신 방법 (밤 9시 결산 루틴)
 
 ```bash
 # 1) 원본 현황판 데이터 갱신 (work/office-dashboard/data.json)
-# 2) 공개용으로 내보내기 (이메일·전화번호 제거 + 검사)
-python3 work/office-webapp/sync_data.py
-# 3) 배포
-cd work/office-webapp
-git add -A && git commit -m "chore: $(date +%F) 현황 갱신" && git push
+# 2) 배포 — 공개용 변환 + 개인정보 검사 + 커밋 + push + 확인까지 한 번에
+bash work/office-webapp/deploy.sh
 ```
+
+수동으로 할 때는 `python3 work/office-webapp/sync_data.py` → `git add -A && git commit && git push`,
+확인은 `python3 work/office-webapp/verify.py`.
 
 Pages가 `main` 브랜치 루트를 바라보므로 push 후 1~2분이면 폰 화면에 반영됩니다.
 방문자는 캐시를 피해 `data.json?t=...` 로 받고, 서비스 워커도 데이터는 네트워크 우선이라

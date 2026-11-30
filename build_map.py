@@ -164,6 +164,8 @@ g = [rect(*B, 11, F_MEET),
      path("M110 146.5h10 M125 146.5h18 M148 146.5h14", stroke="#B9C7D6", sw=1.1),
      rect(112, 144.6, 5, 1.6, .8, "#7FB2E0"),
      rect(120, 144.6, 4, 1.6, .8, "#E88A78"),
+     ell(CX, CY, 70, 50, "#F4E4C9"),
+     ell(CX - 1, CY, 62, 43, "none", "#EAD6B4", 1, dash="3 3"),
      ell(CX, CY, 53, 35, "#D9B98F", op=.45, transform="translate(1 2)"),
      ell(CX, CY, 53, 35, WOOD_1, WOOD_3, .9),
      ell(CX, CY, 45, 28, "#F6E5C6"),
@@ -211,7 +213,7 @@ g = [rect(*C, 11, F_CAFE), rect(C[0], C[1], C[2], C[3], 11, "url(#tile)"),
      rect(324, 214, 5.6, 5, 1.2, WHITE, "#E3D6C0", .7),
      rect(324, 214, 5.6, 1.6, .6, "#EFE3CE"),
      plant(212, 220, .62)]
-for cy in (170, 195, 219):
+for cy in (176, 198, 221):
     g.append(circ(286, cy + 1, 7.4, "#C79F6B", op=.5))
     g.append(circ(286, cy, 7.2, "#D7A06F"))
     g.append(circ(286, cy, 4.8, "#F0CFA9"))

@@ -215,8 +215,8 @@
 
   const SEATS = {
     desk: [
-      { id: 'desk0', x: 60, y: 88 }, { id: 'desk1', x: 140, y: 88 },
-      { id: 'desk2', x: 220, y: 88 }, { id: 'desk3', x: 300, y: 88 },
+      { id: 'desk0', x: 60, y: 94 }, { id: 'desk1', x: 140, y: 94 },
+      { id: 'desk2', x: 220, y: 94 }, { id: 'desk3', x: 300, y: 94 },
     ],
     meet: [
       { id: 'meet0', x: 104, y: 174 }, { id: 'meet1', x: 62.9, y: 182.6, bly: 20 },
@@ -227,8 +227,8 @@
       { id: 'meet10', x: 145.1, y: 182.6 },
     ],
     cafe: [
-      { id: 'cafe0', x: 286, y: 170 }, { id: 'cafe1', x: 286, y: 195 },
-      { id: 'cafe2', x: 286, y: 219 },
+      { id: 'cafe0', x: 286, y: 176 }, { id: 'cafe1', x: 286, y: 198 },
+      { id: 'cafe2', x: 286, y: 221 },
     ],
     lounge: [
       { id: 'sofa0', x: 50, y: 364 }, { id: 'sofa1', x: 92, y: 364, bly: 18 },
@@ -239,7 +239,7 @@
       { id: 'arcade0', x: 228, y: 296 }, { id: 'shelf0', x: 321, y: 294 },
       { id: 'bean0', x: 272, y: 300 },
     ],
-    guest: [{ id: 'guest0', x: 300, y: 392 }],
+    guest: [{ id: 'guest0', x: 302, y: 386 }],
   };
   const ZONES = ['desk', 'meet', 'cafe', 'lounge', 'play', 'guest'];
   const ZONE_OF = {};

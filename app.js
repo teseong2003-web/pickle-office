@@ -450,6 +450,7 @@
     }
 
     function syncButtons() {
+      el.map.classList.toggle('crowd', mode === 'meeting');
       const pair = [[el.actMeeting, 'meeting'], [el.actCafe, 'cafe'], [el.actWork, 'work']];
       pair.forEach(([btn, m]) => {
         const on = mode === m;

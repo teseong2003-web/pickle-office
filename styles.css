@@ -286,8 +286,10 @@ h1{font-size:20px;font-weight:900;letter-spacing:-.4px;margin-top:3px;line-heigh
   transform:translateX(-50%) rotate(45deg);border-radius:0 0 2px 0;
 }
 
+.map.crowd .actor__tag{opacity:0;transform:translateX(-50%) scale(.9)}
 .actor__tag{
   position:absolute;left:0;top:calc(var(--u) * 2);
+  transition:opacity .25s ease,transform .25s ease;
   transform:translateX(-50%);
   font-size:max(8px, calc(var(--u) * 5.8));font-weight:800;line-height:1.2;
   color:var(--tagc,#8a6e48);

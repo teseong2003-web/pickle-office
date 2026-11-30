@@ -14,7 +14,7 @@ import urllib.request
 
 BASE = "https://teseong2003-web.github.io/pickle-office/"
 FILES = ["", "index.html", "styles.css", "app.js", "data.json", "manifest.json",
-         "sw.js", "icons/icon-192.png", "assets/boss.webp"]
+         "map.svg", "sw.js", "icons/icon-192.png", "assets/boss.webp"]
 
 
 def get(url: str, timeout: int = 20):

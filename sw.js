@@ -2,7 +2,7 @@
    원칙: 온라인일 때는 **항상 네트워크가 이긴다** (배포 직후 폰에서도 바로 새 화면).
    네트워크가 없을 때만 마지막으로 받아 둔 사본을 쓰고, data.json 은 늘 네트워크 우선. */
 
-const VERSION = 'pickle-office-v5';
+const VERSION = 'pickle-office-v6';
 const SHELL = [
   './',
   'index.html',
@@ -75,8 +75,10 @@ self.addEventListener('fetch', (event) => {
   }
 
   // 3) 그 밖의 정적 파일: 네트워크 우선 → 실패하면 캐시
+  //    cache:'no-cache' 는 브라우저 HTTP 캐시를 '재검증'해서 쓴다 (max-age=600 때문에
+  //    배포 후 10분씩 옛 파일이 보이던 문제 방지)
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: 'no-cache' })
       .then((res) => put(req, res))
       .catch(() => caches.match(req).then((hit) => hit || Response.error()))
   );

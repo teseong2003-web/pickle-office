@@ -1,7 +1,8 @@
 /* 피클 AI 사무실 · 서비스 워커
-   껍데기(index/styles/app/아이콘)는 미리 받아두고, data.json 은 항상 네트워크 우선. */
+   원칙: 온라인일 때는 **항상 네트워크가 이긴다** (배포 직후 폰에서도 바로 새 화면).
+   네트워크가 없을 때만 마지막으로 받아 둔 사본을 쓰고, data.json 은 늘 네트워크 우선. */
 
-const VERSION = 'pickle-office-v4';
+const VERSION = 'pickle-office-v5';
 const SHELL = [
   './',
   'index.html',
@@ -24,7 +25,8 @@ const SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(VERSION)
-      .then((cache) => cache.addAll(SHELL))
+      // 하나가 실패해도 설치는 끝까지 (404 하나로 오프라인 캐시 전체를 잃지 않게)
+      .then((cache) => Promise.allSettled(SHELL.map((url) => cache.add(url))))
       .then(() => self.skipWaiting())
   );
 });
@@ -37,6 +39,14 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+function put(request, response) {
+  if (response && response.ok) {
+    const copy = response.clone();
+    caches.open(VERSION).then((c) => c.put(request, copy)).catch(() => {});
+  }
+  return response;
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -44,49 +54,30 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // 폰트 등 외부 리소스는 그대로 둔다
 
-  const isData = url.pathname.endsWith('/data.json') || url.pathname.endsWith('data.json');
-
-  // 1) 현황 데이터: 네트워크 우선, 실패하면 마지막 성공본
-  if (isData) {
-    event.respondWith(
-      fetch(req, { cache: 'no-store' })
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(VERSION).then((c) => c.put('data.json', copy));
-          return res;
-        })
-        .catch(() => caches.match('data.json'))
-    );
-    return;
-  }
-
-  // 2) 화면 이동: 네트워크 우선, 오프라인이면 캐시된 index
+  // 1) 화면 이동: 네트워크 우선, 오프라인이면 캐시된 index
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(VERSION).then((c) => c.put('index.html', copy));
-          return res;
-        })
-        .catch(() => caches.match('index.html'))
+        .then((res) => put('index.html', res))
+        .catch(() => caches.match('index.html').then((hit) => hit || caches.match('./')))
     );
     return;
   }
 
-  // 3) 그 밖의 정적 파일: 캐시 우선 + 뒤에서 갱신
+  // 2) 현황 데이터: 네트워크 우선(캐시 금지), 실패하면 마지막 성공본
+  if (url.pathname.endsWith('data.json')) {
+    event.respondWith(
+      fetch(req, { cache: 'no-store' })
+        .then((res) => put('data.json', res))
+        .catch(() => caches.match('data.json').then((hit) => hit || Response.error()))
+    );
+    return;
+  }
+
+  // 3) 그 밖의 정적 파일: 네트워크 우선 → 실패하면 캐시
   event.respondWith(
-    caches.match(req).then((hit) => {
-      const refresh = fetch(req)
-        .then((res) => {
-          if (res && res.ok) {
-            const copy = res.clone();
-            caches.open(VERSION).then((c) => c.put(req, copy));
-          }
-          return res;
-        })
-        .catch(() => hit);
-      return hit || refresh;
-    })
+    fetch(req)
+      .then((res) => put(req, res))
+      .catch(() => caches.match(req).then((hit) => hit || Response.error()))
   );
 });

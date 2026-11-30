@@ -291,9 +291,9 @@
   };
 
   const REST = [
-    '커피 한 잔 ☕', '쉬는 중 🍃', '디저트 타임 🍪', '담소 중 💬',
-    '음악 듣는 중 🎧', '낮잠 각 😴', '책 읽는 중 📖', '한숨 돌리기 😌',
-    '커피 충전 중 ☕', '창밖 보는 중 🌤', '구경 중 👀',
+    '커피 한 잔 ☕', '쉬는 중 🍃', '디저트 🍪', '담소 중 💬',
+    '음악 🎧', '낮잠 각 😴', '독서 📖', '한숨 돌리기 😌',
+    '충전 중 ☕', '창밖 보기 🌤', '구경 중 👀',
   ];
 
   const MEET_CHATTER = ['🗣', '💬', '📊', '📝', '🗓', '🤝', '💡', '✅'];
@@ -379,7 +379,7 @@
     function planCafe() {
       reset();
       // 카페 바는 두 명만(스툴 간격이 좁아 말풍선이 겹친다) · 게스트는 자기 구석에 남는다
-      const order = ['cafe0', 'cafe2', 'sofa0', 'sofa1', 'arm0', 'pouf0', 'cush0',
+      const order = ['cafe0', 'cafe1', 'cafe2', 'sofa0', 'sofa1', 'arm0', 'pouf0',
                      'arcade0', 'bean0', 'shelf0', 'guest0'];
       actors.forEach((a, i) => {
         const id = order[i];

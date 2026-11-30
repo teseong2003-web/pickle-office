@@ -227,8 +227,8 @@
       { id: 'meet10', x: 145.1, y: 182.6 },
     ],
     cafe: [
-      { id: 'cafe0', x: 286, y: 180 }, { id: 'cafe1', x: 286, y: 202 },
-      { id: 'cafe2', x: 286, y: 224 },
+      { id: 'cafe0', x: 230, y: 192 }, { id: 'cafe1', x: 268, y: 192, bly: 22 },
+      { id: 'cafe2', x: 306, y: 192 },
     ],
     lounge: [
       { id: 'sofa0', x: 50, y: 364 }, { id: 'sofa1', x: 92, y: 364, bly: 18 },

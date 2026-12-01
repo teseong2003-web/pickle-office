@@ -15,6 +15,8 @@
     map: $('map'), actors: $('actors'), toast: $('toast'),
     officeState: $('office-state'),
     actMeeting: $('act-meeting'), actCafe: $('act-cafe'), actWork: $('act-work'),
+    metrics: $('metrics'), metricsTitle: $('metrics-title'), metricsAsOf: $('metrics-asof'),
+    metricsYt: $('metrics-yt'), metricsMini: $('metrics-mini'), metricsNote: $('metrics-note'),
   };
   const tpl = $('team-tpl');
 
@@ -120,6 +122,127 @@
     return card;
   }
 
+  /* ── 실적 한눈에 (data.json 의 metrics) ─── */
+
+  const nf = new Intl.NumberFormat('ko-KR');
+  const fmtNum = (v) => (typeof v === 'number' && isFinite(v) ? nf.format(v) : '—');
+  const smooth = () => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+
+  function jumpToCard(no) {
+    const card = cards.get(String(no));
+    if (!card) return;
+    card.scrollIntoView({ behavior: smooth(), block: 'center' });
+    card.classList.remove('hit');
+    void card.offsetWidth;
+    card.classList.add('hit');
+    setTimeout(() => card.classList.remove('hit'), 1700);
+  }
+
+  function ytRow(c) {
+    const row = mk('button', 'yt-row');
+    row.type = 'button';
+    row.style.setProperty('--c', c.accent || '#1ac182');
+    row.setAttribute('aria-label',
+      `${c.name || '채널'} · 구독자 ${fmtNum(c.subs)} · 영상 ${fmtNum(c.videos)} · 조회수 ${fmtNum(c.views)}`);
+
+    const nm = mk('span', 'nm');
+    nm.appendChild(mk('i'));
+    const label = mk('span');
+    label.textContent = c.name || '';
+    nm.appendChild(label);
+    row.appendChild(nm);
+
+    [c.subs, c.videos, c.views].forEach((v) => {
+      const cell = mk('span', 'num');
+      if (typeof v !== 'number' || !isFinite(v)) cell.classList.add('is-empty');
+      const b = mk('b');
+      b.textContent = fmtNum(v);
+      cell.appendChild(b);
+      row.appendChild(cell);
+    });
+
+    if (c.no) row.addEventListener('click', () => jumpToCard(c.no));
+    return row;
+  }
+
+  function miniCard(it) {
+    const card = mk('button', 'mc');
+    card.type = 'button';
+    card.style.setProperty('--c', it.accent || '#1ac182');
+    card.setAttribute('aria-label', `${it.label || ''} ${it.value || ''}${it.sub ? ` ${it.sub}` : ''}`);
+
+    const lb = mk('span', 'lb');
+    lb.appendChild(mk('i'));
+    const lbTxt = mk('span');
+    lbTxt.textContent = it.label || '';
+    lb.appendChild(lbTxt);
+
+    const vl = mk('span', 'vl');
+    vl.textContent = it.value || '—';
+
+    card.append(lb, vl);
+    if (it.sub) {
+      const sb = mk('span', 'sb');
+      sb.textContent = it.sub;
+      card.appendChild(sb);
+    }
+    if (it.no) card.addEventListener('click', () => jumpToCard(it.no));
+    return card;
+  }
+
+  function renderMetrics(m) {
+    if (!el.metrics) return;
+    const chans = (m && m.youtube && Array.isArray(m.youtube.channels)) ? m.youtube.channels : [];
+    const items = (m && Array.isArray(m.items)) ? m.items : [];
+    if (!m || (!chans.length && !items.length)) { el.metrics.hidden = true; return; }
+
+    el.metrics.hidden = false;
+    if (el.metricsTitle && m.title) el.metricsTitle.textContent = m.title;
+    const asOf = m.as_of ? `${m.as_of} 기준` : '';
+    el.metricsAsOf.textContent = asOf;
+
+    el.metricsYt.replaceChildren();
+    el.metricsYt.hidden = !chans.length;
+    if (chans.length) {
+      const sum = (k) => chans.reduce((a, c) => a + (typeof c[k] === 'number' ? c[k] : 0), 0);
+
+      const top = mk('div', 'yt-top');
+      const label = mk('span', 'yt-label');
+      label.textContent = (m.youtube && m.youtube.label) || `유튜브 ${chans.length}채널`;
+      const tot = mk('span', 'yt-tot');
+      [['subs', '구독'], ['videos', '영상'], ['views', '조회']].forEach(([k, word], i) => {
+        if (i) tot.appendChild(mk('i'));
+        const b = mk('b');
+        b.textContent = fmtNum(sum(k));
+        tot.append(b, document.createTextNode(word));
+      });
+      top.append(label, tot);
+
+      const cols = mk('div', 'yt-cols');
+      ['채널', '구독', '영상', '조회'].forEach((t) => {
+        const s = mk('span');
+        s.textContent = t;
+        cols.appendChild(s);
+      });
+
+      const ul = mk('ul', 'yt-list');
+      chans.forEach((c) => {
+        const li = mk('li');
+        li.appendChild(ytRow(c));
+        ul.appendChild(li);
+      });
+
+      el.metricsYt.append(top, cols, ul);
+    }
+
+    el.metricsMini.replaceChildren();
+    el.metricsMini.hidden = !items.length;
+    items.forEach((it) => el.metricsMini.appendChild(miniCard(it)));
+
+    el.metricsNote.textContent = m.note || '';
+    el.metricsNote.hidden = !m.note;
+  }
+
   function render(data) {
     const teams = Array.isArray(data.teams) ? data.teams : [];
     const all = data.boss ? [data.boss, ...teams] : teams;
@@ -159,6 +282,7 @@
     document.title = `${el.title.textContent} · ${data.updated_at || ''}`.trim();
     if (data.footer) el.footer.textContent = data.footer;
 
+    renderMetrics(data.metrics);
     office.build(data);
   }
 

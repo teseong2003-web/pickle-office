@@ -1,9 +1,74 @@
 {
   "date_iso": "2026-12-01",
   "date_label": "2026.12.01 (화)",
-  "updated_at": "19:05",
+  "updated_at": "19:20",
   "title": "피클 AI 사무실",
   "subtitle": "오늘 정기 작업 8건 · 완료 5 · 진행 1 · 대기 2",
+  "metrics": {
+    "as_of": "19:20",
+    "title": "실적 한눈에",
+    "youtube": {
+      "label": "유튜브 4채널",
+      "channels": [
+        {
+          "no": "02",
+          "name": "NOCTURA",
+          "accent": "#6C5CE7",
+          "subs": 1,
+          "videos": 5,
+          "views": 65
+        },
+        {
+          "no": "03",
+          "name": "Café Nocturne",
+          "accent": "#C08A4E",
+          "subs": null,
+          "videos": 1,
+          "views": 42
+        },
+        {
+          "no": "04",
+          "name": "Seoul Snap",
+          "accent": "#3B82F6",
+          "subs": 2,
+          "videos": 4,
+          "views": 1707
+        },
+        {
+          "no": "08",
+          "name": "K-Twist",
+          "accent": "#D93B2B",
+          "subs": null,
+          "videos": 4,
+          "views": 194
+        }
+      ]
+    },
+    "items": [
+      {
+        "no": "05",
+        "label": "티스토리",
+        "accent": "#E07A5F",
+        "value": "13편",
+        "sub": "오늘 +2편"
+      },
+      {
+        "no": "07",
+        "label": "네이버페이",
+        "accent": "#E0A011",
+        "value": "438원",
+        "sub": "오늘 +118원"
+      },
+      {
+        "no": "06",
+        "label": "쿠팡 특가",
+        "accent": "#EF6C57",
+        "value": "1건",
+        "sub": "오늘 알림"
+      }
+    ],
+    "note": "구독자 —는 YouTube가 수를 표시하지 않는 채널 · 20:00 카페 BGM, 20:30 Seoul Snap 1편씩 더 올라가요"
+  },
   "boss": {
     "no": "01",
     "name": "피클 총괄",
@@ -15,7 +80,8 @@
       "오전 **4건 완료** · 쇼츠·티스토리·페이·K-Twist",
       "**13:46** Seoul Snap 4편(한복 무료입장) 공개",
       "**18:22 NOCTURA** Key on the Table 공개 · 20:00 카페 BGM 대기",
-      "**18:47 티스토리** 2편째 발행 · 에너지바우처"
+      "**18:47 티스토리** 2편째 발행 · 에너지바우처",
+      "**19:20** 웹앱에 **실적 패널** 추가 · 유튜브 4채널·티스토리·페이·쿠팡 한눈에"
     ]
   },
   "teams": [

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 
@@ -58,6 +58,17 @@
   </header>
 
   <main class="body">
+
+    <!-- ── 실적 한눈에 (data.json 의 metrics 로 채워진다) ───── -->
+    <section class="metrics" id="metrics" aria-labelledby="metrics-title" hidden>
+      <div class="metrics-head">
+        <h2 id="metrics-title">실적 한눈에</h2>
+        <p class="metrics-asof" id="metrics-asof"></p>
+      </div>
+      <div class="yt" id="metrics-yt"></div>
+      <div class="mini" id="metrics-mini"></div>
+      <p class="metrics-note" id="metrics-note" hidden></p>
+    </section>
 
     <!-- ── 탑뷰 사무실 ─────────────────────────────── -->
     <section class="office" aria-labelledby="office-title">
@@ -127,6 +138,6 @@
   </article>
 </template>
 
-<script src="app.js?v=8" defer></script>
+<script src="app.js?v=9" defer></script>
 </body>
 </html>

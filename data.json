@@ -1,20 +1,20 @@
 {
-  "date_iso": "2026-11-30",
-  "date_label": "2026년 11월 30일 월요일",
-  "updated_at": "21:00",
+  "date_iso": "2026-12-01",
+  "date_label": "2026.12.01 (화)",
+  "updated_at": "11:25",
   "title": "피클 AI 사무실",
-  "subtitle": "오늘 돌아간 정기 작업 8건 · 전부 완료",
+  "subtitle": "오늘 정기 작업 8건 · 완료 3 · 진행 3 · 대기 2",
   "boss": {
     "no": "01",
     "name": "피클 총괄",
     "role": "메인 비서 · 총괄",
     "avatar": "assets/boss.webp",
-    "status": "done",
+    "status": "running",
     "tagline": "전체 지휘 · 일감 배분 · 결과 검수",
     "notes": [
-      "**매일 밤 9시** 일일 결산 보고",
-      "오늘 8건 **전부 완료** · 실패 0건",
-      "내일 09:30 적립부터 **정상 재개**"
+      "오전 **3건 완료** · 쇼츠·티스토리·페이 적립",
+      "K-Twist **11:30 회차** 2편 예약 진행 중",
+      "**17:00 NOCTURA → 20:00 카페 BGM** 대기"
     ]
   },
   "teams": [
@@ -23,39 +23,39 @@
       "name": "NOCTURA 팀",
       "role": "유튜브 뮤비 · 매일 17:00",
       "avatar": "assets/noctura.webp",
-      "status": "done",
+      "status": "waiting",
       "accent": "#6C5CE7",
       "bullets": [
-        "**Breath on Glass** 17:05 공개 완료",
-        "풀버전 3:01 + 쇼츠 36초 동시 업로드"
+        "**17:00** 신곡·뮤비 공개 대기",
+        "직전 곡 Breath on Glass 공개 완료"
       ],
-      "next": "다음 실행 · 내일 17:00"
+      "next": "다음 실행 · 오늘 17:00"
     },
     {
       "no": "03",
       "name": "Café Nocturne 팀",
       "role": "1시간 카페 BGM · 매일 20:00",
       "avatar": "assets/cafe.webp",
-      "status": "done",
+      "status": "waiting",
       "accent": "#C08A4E",
       "bullets": [
-        "**192kbps 고음질** 1시간 BGM 공개",
-        "기존 저음질판은 비공개 처리"
+        "**20:00** 1시간 BGM 업로드 대기",
+        "지난 회차 **192kbps** 고음질판 유지"
       ],
-      "next": "다음 실행 · 내일 20:00"
+      "next": "다음 실행 · 오늘 20:00"
     },
     {
       "no": "04",
-      "name": "해외 쇼츠 팀",
-      "role": "영어 쇼츠 · 매일 14:00",
+      "name": "Seoul Snap 팀",
+      "role": "영어 쇼츠 · 09:00 / 14:00 / 20:30",
       "avatar": "assets/shorts.webp",
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "오늘 **2편 공개** · 1편 3시간 215회",
-        "2편 20:52 공개 · 내일부터 하루 3회"
+        "**09:00** 3편 공개 · Seoul Before 9 A.M.",
+        "명동 → 남대문 → 9시 서울, 36초"
       ],
-      "next": "다음 실행 · 내일 09:00"
+      "next": "다음 실행 · 오늘 14:00"
     },
     {
       "no": "05",
@@ -65,23 +65,23 @@
       "status": "done",
       "accent": "#E07A5F",
       "bullets": [
-        "**18:49** 첫 글 발행 · tistory.com/12",
-        "근로장려금 12/1 마감 안내 글"
+        "**10:55** 발행 · 국가건강검진·스케일링",
+        "짝수년생 12/31 마감 · tistory.com/13"
       ],
-      "next": "다음 실행 · 내일 10:30"
+      "next": "다음 실행 · 오늘 18:30"
     },
     {
       "no": "06",
       "name": "쿠팡 특가 감시 팀",
       "role": "역대가 탐색 · 2시간마다",
       "avatar": "assets/coupang.webp",
-      "status": "done",
+      "status": "running",
       "accent": "#EF6C57",
       "bullets": [
-        "**파나소닉 면도기** 220,150원 역대가 알림",
-        "2시간 점검 계속 가동 · 추가 특가 없음"
+        "**10:00** 점검 · 새 역대가 없음",
+        "2시간마다 자동 점검 계속 가동"
       ],
-      "next": "다음 점검 · 22:00"
+      "next": "다음 점검 · 12:00"
     },
     {
       "no": "07",
@@ -91,23 +91,23 @@
       "status": "done",
       "accent": "#E0A011",
       "bullets": [
-        "**+46원** 적립 (274원 → 320원)",
-        "클릭 적립 3건 · 매일 09:30 유지"
+        "**+118원** 적립 · 320원 → 438원",
+        "15원 7건 · 10원·2원·1원 각 1건"
       ],
       "next": "다음 실행 · 내일 09:30"
     },
     {
       "no": "08",
       "name": "K-Twist 팀",
-      "role": "한국 유행 밈·반전 쇼츠 · 매일 11:30 / 19:00",
+      "role": "한국 유행 밈 쇼츠 · 매일 11:30 / 19:00",
       "avatar": "assets/ktwist.webp",
-      "status": "done",
+      "status": "running",
       "accent": "#D93B2B",
       "bullets": [
-        "**K-Twist(@ktwistshorts)** 채널 개설 완료",
-        "첫 밈 쇼츠 **Rau-Reol** 공개 · 7cfGYNyZhJk"
+        "**11:30** 회차 2편 예약 완료",
+        "곶감 챌린지 · 연애의 조건 역주행"
       ],
-      "next": "내일부터 하루 2회 · 11:30 / 19:00"
+      "next": "다음 회차 · 오늘 19:00"
     }
   ]
 }

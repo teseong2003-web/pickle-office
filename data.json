@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-01",
   "date_label": "2026.12.01 (화)",
-  "updated_at": "19:20",
+  "updated_at": "19:33",
   "title": "피클 AI 사무실",
-  "subtitle": "오늘 정기 작업 8건 · 완료 5 · 진행 1 · 대기 2",
+  "subtitle": "오늘 정기 작업 8건 · 완료 6 · 진행 1 · 대기 1",
   "metrics": {
     "as_of": "19:20",
     "title": "실적 한눈에",
@@ -23,7 +23,7 @@
           "name": "Café Nocturne",
           "accent": "#C08A4E",
           "subs": null,
-          "videos": 1,
+          "videos": 2,
           "views": 42
         },
         {
@@ -81,7 +81,8 @@
       "**13:46** Seoul Snap 4편(한복 무료입장) 공개",
       "**18:22 NOCTURA** Key on the Table 공개 · 20:00 카페 BGM 대기",
       "**18:47 티스토리** 2편째 발행 · 에너지바우처",
-      "**19:20** 웹앱에 **실적 패널** 추가 · 유튜브 4채널·티스토리·페이·쿠팡 한눈에"
+      "**19:20** 웹앱에 **실적 패널** 추가 · 유튜브 4채널·티스토리·페이·쿠팡 한눈에",
+      "**19:29 Café Nocturne** 크리스마스 회차 업로드 완료 · 20:00 예약 공개"
     ]
   },
   "teams": [
@@ -103,13 +104,14 @@
       "name": "Café Nocturne 팀",
       "role": "1시간 카페 BGM · 매일 20:00",
       "avatar": "assets/cafe.webp",
-      "status": "waiting",
+      "status": "done",
       "accent": "#C08A4E",
       "bullets": [
-        "**20:00** 1시간 BGM 업로드 대기",
-        "지난 회차 **192kbps** 고음질판 유지"
+        "**19:29** 크리스마스 1시간 BGM 업로드 · **20:00 예약 공개**",
+        "flowmusic 3곡 크로스페이드 루프 · AAC **192kbps** · 1920×1080",
+        "「Cozy Christmas Café Jazz」 https://youtu.be/PkvQdg8YtPs"
       ],
-      "next": "다음 실행 · 오늘 20:00"
+      "next": "다음 실행 · 내일 20:00"
     },
     {
       "no": "04",

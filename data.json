@@ -1,11 +1,11 @@
 {
-  "date_iso": "2026-12-01",
-  "date_label": "2026.12.01 (화)",
-  "updated_at": "02:52",
+  "date_iso": "2026-12-02",
+  "date_label": "2026.12.02 (수)",
+  "updated_at": "09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "오늘 정기 작업 8건 · 완료 8 · 추가 4편(K-Twist 6편·Seoul Snap 6·7편)",
+  "subtitle": "오늘 정기 작업 8건 · 완료 1 · 09:00 Seoul Snap 8편 공개",
   "metrics": {
-    "as_of": "02:45",
+    "as_of": "09:00",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 4채널",
@@ -31,7 +31,7 @@
           "name": "Seoul Snap",
           "accent": "#3B82F6",
           "subs": 2,
-          "videos": 7,
+          "videos": 8,
           "views": 2292
         },
         {
@@ -77,10 +77,9 @@
     "status": "done",
     "tagline": "전체 지휘 · 일감 배분 · 결과 검수",
     "notes": [
-      "오늘 정기 작업 **8건 전부 완료** · 실패 0건 · 예외 추가 4편(K-Twist 6편·Seoul Snap 6·7편)",
-      "**18:22 NOCTURA** · **19:29 카페 BGM** · **20:15 Seoul Snap 5편** · **21:50 K-Twist 5편** · **22:03 Seoul Snap 6편**",
-      "**12/2 02:37 K-Twist 6편**(AI 보컬 인기가요 1위 · 26초 · 첫 2초 훅+댓글 유도) · **02:39 Seoul Snap 7편**(소주 예절 · 29초) 공개 — 쇼츠 6편 조회 **373**, Seoul Snap 7편 **2,292**",
-      "유튜브 4채널 조회 **2,460**(12/1 22:06) · 구독 4 · 티스토리 13편"
+      "**12/2 09:00 Seoul Snap 8편** 공개 — 서울 지하철 1,550원($1.10)·30분 무료 환승·조조 20% 할인, 25초 22컷",
+      "오늘 정기 작업 8건 · 완료 1건 · 나머지는 10:30(티스토리)부터 순차 실행",
+      "유튜브 4채널 · Seoul Snap 쇼츠 8편(조회 2,292, 12/1 기준)"
     ]
   },
   "teams": [
@@ -89,7 +88,7 @@
       "name": "NOCTURA 팀",
       "role": "유튜브 뮤비 · 매일 17:00",
       "avatar": "assets/noctura.webp",
-      "status": "done",
+      "status": "wait",
       "accent": "#6C5CE7",
       "bullets": [
         "**18:22** Key on the Table 뮤비 공개 · 쇼츠 18:26",
@@ -102,7 +101,7 @@
       "name": "Café Nocturne 팀",
       "role": "1시간 카페 BGM · 매일 20:00",
       "avatar": "assets/cafe.webp",
-      "status": "done",
+      "status": "wait",
       "accent": "#C08A4E",
       "bullets": [
         "**19:29** 크리스마스 1시간 BGM 업로드 · **20:00 정시 공개**",
@@ -118,17 +117,17 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**12/2 02:39** 7편 공개 · 소주 예절 · **29초** · 22컷",
-        "쇼츠 7편 · 채널 조회 **2,292** · 1편 1,115회 · 7편 0회"
+        "**12/2 09:00** 8편 공개 · 서울 지하철 $1.10 · **25초** · 22컷",
+        "쇼츠 8편 · 채널 조회 **2,292** · 1편 1,115회 · 8편 0회"
       ],
-      "next": "다음 실행 · 오늘 09:00"
+      "next": "다음 실행 · 오늘 14:00"
     },
     {
       "no": "05",
       "name": "티스토리 팀",
       "role": "생활정보 블로그 · 10:30 / 18:30",
       "avatar": "assets/tistory.webp",
-      "status": "done",
+      "status": "wait",
       "accent": "#E07A5F",
       "bullets": [
         "**18:47** 2편째 발행 · 에너지바우처 14만 7천원",
@@ -141,7 +140,7 @@
       "name": "쿠팡 특가 감시 팀",
       "role": "역대가 탐색 · 2시간마다",
       "avatar": "assets/coupang.webp",
-      "status": "done",
+      "status": "wait",
       "accent": "#EF6C57",
       "bullets": [
         "**17:25** 스마트카라 블레이드X 5L **596,740원** (57%↓)",
@@ -154,7 +153,7 @@
       "name": "네이버페이 적립 팀",
       "role": "포인트 적립 · 매일 09:30",
       "avatar": "assets/naverpay.webp",
-      "status": "done",
+      "status": "wait",
       "accent": "#E0A011",
       "bullets": [
         "**+118원** 적립 · 320원 → 438원",
@@ -167,7 +166,7 @@
       "name": "K-Twist 팀",
       "role": "한국 유행 밈 쇼츠 · 매일 11:30 / 19:00",
       "avatar": "assets/ktwist.webp",
-      "status": "done",
+      "status": "wait",
       "accent": "#D93B2B",
       "bullets": [
         "**12/2 02:37 공개** · AI 보컬 '머무르' 인기가요 1위 사건 · **26초** · 첫 2초 훅(1.0·1.9초 2컷)+댓글 유도 엔딩",

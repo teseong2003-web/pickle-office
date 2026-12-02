@@ -1,11 +1,11 @@
 {
   "date_iso": "2026-12-02",
   "date_label": "2026.12.02 (수)",
-  "updated_at": "2026-12-02 21:07",
+  "updated_at": "2026-12-02 21:10",
   "title": "피클 AI 사무실",
   "subtitle": "오늘 정기 작업 8건 · 완료 5 · 20:58 Seoul Snap 10편(한강 무료 공원) 공개 · 17:39 NOCTURA 뮤비",
   "metrics": {
-    "as_of": "21:07",
+    "as_of": "21:10",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 4채널",
@@ -30,9 +30,9 @@
           "no": "04",
           "name": "Seoul Snap",
           "accent": "#3B82F6",
-          "subs": 2,
+          "subs": 3,
           "videos": 10,
-          "views": 2292
+          "views": 4950
         },
         {
           "no": "08",
@@ -67,7 +67,7 @@
         "sub": "오늘 알림"
       }
     ],
-    "note": "구독자 —는 YouTube가 수를 표시하지 않는 채널 · Seoul Snap 1편 조회수는 '1천회' 반올림 표시"
+    "note": "구독자 —는 YouTube가 수를 표시하지 않는 채널 · Seoul Snap 조회수는 채널 페이지 표시값 합(1편 '1.2천' 반올림)"
   },
   "boss": {
     "no": "01",

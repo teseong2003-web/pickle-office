@@ -1,11 +1,11 @@
 {
   "date_iso": "2026-12-02",
   "date_label": "2026.12.02 (수)",
-  "updated_at": "2026-12-02 19:10",
+  "updated_at": "2026-12-02 20:55",
   "title": "피클 AI 사무실",
   "subtitle": "오늘 정기 작업 8건 · 완료 5 · 17:39 NOCTURA Left on Read 뮤비 공개 · 17:44 쇼츠",
   "metrics": {
-    "as_of": "19:10",
+    "as_of": "20:55",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 4채널",
@@ -23,8 +23,8 @@
           "name": "Café Nocturne",
           "accent": "#C08A4E",
           "subs": 1,
-          "videos": 2,
-          "views": 46
+          "videos": 3,
+          "views": 94
         },
         {
           "no": "04",
@@ -103,13 +103,13 @@
       "name": "Café Nocturne 팀",
       "role": "1시간 카페 BGM · 매일 20:00",
       "avatar": "assets/cafe.webp",
-      "status": "wait",
+      "status": "done",
       "accent": "#C08A4E",
       "bullets": [
-        "**19:29** 크리스마스 1시간 BGM 업로드 · **20:00 정시 공개**",
-        "공개 1시간 만에 **조회 4회** · 구독 1명 · AAC **192kbps**"
+        "**20:50** 캔들라이트 크리스마스 1시간 BGM 업로드 · **즉시 공개**",
+        "제목 \"Candlelit Christmas Café Jazz — Snowy Street Book Nook\" · **1:00:01** · AAC **192kbps**"
       ],
-      "next": "다음 실행 · 내일 20:00"
+      "next": "다음 실행 · 내일 20:00 (화제: 눈 내리는 성탄 재즈 라운지)"
     },
     {
       "no": "04",

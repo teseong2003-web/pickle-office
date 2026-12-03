@@ -1,11 +1,11 @@
 {
   "date_iso": "2026-12-03",
   "date_label": "2026.12.03 (목)",
-  "updated_at": "13:54",
+  "updated_at": "17:05",
   "title": "피클 AI 사무실",
   "subtitle": "12월 3일 · Seoul Snap 15편 즉시 공개(4층 금기) · 유튜브 공개 조회 7,300+",
   "metrics": {
-    "as_of": "13:54",
+    "as_of": "17:05",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 4채널",
@@ -15,8 +15,8 @@
           "name": "NOCTURA",
           "accent": "#6C5CE7",
           "subs": 1,
-          "videos": 7,
-          "views": 344
+          "videos": 9,
+          "views": 397
         },
         {
           "no": "03",
@@ -92,8 +92,9 @@
       "status": "done",
       "accent": "#6C5CE7",
       "bullets": [
-        "**17:39** Left on Read 뮤비 공개 · 쇼츠 17:44",
-        "공개 조회 **344** (MV 57·쇼츠 287) · 구독 1"
+        "**17:00** Dead Air 뮤비 공개 · 쇼츠 17:15 예약",
+        "2:59.7 풀MV · Veo 클립 3개 · 스틸 4장 · 쇼츠 36초",
+        "채널 조회 **397** (28일) · 구독 1"
       ],
       "next": "다음 실행 · 내일 17:00"
     },

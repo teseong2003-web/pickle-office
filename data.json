@@ -1,11 +1,11 @@
 {
   "date_iso": "2026-12-03",
   "date_label": "2026.12.03 (목)",
-  "updated_at": "18:51",
+  "updated_at": "20:02",
   "title": "피클 AI 사무실",
   "subtitle": "12월 3일 · Seoul Snap 15편 즉시 공개(4층 금기) · 유튜브 공개 조회 7,300+",
   "metrics": {
-    "as_of": "18:51",
+    "as_of": "20:02",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 4채널",
@@ -23,7 +23,7 @@
           "name": "Café Nocturne",
           "accent": "#C08A4E",
           "subs": 1,
-          "videos": 3,
+          "videos": 4,
           "views": 105
         },
         {
@@ -106,8 +106,9 @@
       "status": "done",
       "accent": "#C08A4E",
       "bullets": [
-        "**20:50** 캔들라이트 크리스마스 BGM 공개 · 1:00:01",
-        "공개 조회 **105** · 구독 1 · AAC 192kbps"
+        "**20:00** 크리스마스 베이커리 카페 BGM 예약 공개 · 1:00:00 (1920×1080·AAC 192k)",
+        "Winter Bakery Trio · Midnight Sleigh Café · Winter Bell Lo-Fi 3곡 크로스페이드",
+        "채널 4편 · 공개 조회 **105** · 구독 1"
       ],
       "next": "다음 실행 · 내일 20:00"
     },

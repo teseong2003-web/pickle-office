@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-04",
   "date_label": "2026.12.04 (금)",
-  "updated_at": "2026-12-04 15:12 KST",
+  "updated_at": "2026-12-04 17:40 KST",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 4일 · Seoul Snap 19편 즉시 공개(문 앞 신발·문지방 금기) · 티스토리 19편 발행(모두의카드 출퇴근 시차 환급) · 09:00 학습으로 게시 시각 규칙 재정비",
+  "subtitle": "12월 4일 · NOCTURA 신곡 December Without You 17:12 공개(쇼츠 17:22) · Seoul Snap 19편·티스토리 19편 발행 완료",
   "metrics": {
     "as_of": "09:30",
     "title": "실적 한눈에",
@@ -15,8 +15,8 @@
           "name": "NOCTURA",
           "accent": "#6C5CE7",
           "subs": 1,
-          "videos": 9,
-          "views": 397
+          "videos": 11,
+          "views": 470
         },
         {
           "no": "03",
@@ -93,9 +93,9 @@
       "status": "done",
       "accent": "#6C5CE7",
       "bullets": [
-        "**17:00** Dead Air 뮤비 공개 · 쇼츠 17:15 예약",
-        "2:59.7 풀MV · Veo 클립 3개 · 스틸 4장 · 쇼츠 36초",
-        "채널 조회 **397** (28일) · 구독 1"
+        "**17:12** December Without You 뮤비 공개 · 쇼츠 **17:22**",
+        "2:56.5 풀MV · Veo 클립 3개 · 스틸 4장 · 쇼츠 37초",
+        "채널 조회 **470** (28일) · 구독 1"
       ],
       "next": "다음 실행 · 내일 17:00"
     },

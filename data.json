@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-04",
   "date_label": "2026.12.04 (금)",
-  "updated_at": "2026-12-04 18:56 KST",
+  "updated_at": "2026-12-04 19:38 KST",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 4일 · NOCTURA 신곡 December Without You 17:12 공개(쇼츠 17:22) · Seoul Snap 20편·티스토리 20편 발행 완료",
+  "subtitle": "12월 4일 · NOCTURA 신곡 December Without You 17:12 공개(쇼츠 17:22) · Seoul Snap 20편·티스토리 20편 발행 완료 · Café Nocturne 5일차 Snowy Conservatory 20:00 예약",
   "metrics": {
     "as_of": "09:30",
     "title": "실적 한눈에",
@@ -23,8 +23,8 @@
           "name": "Café Nocturne",
           "accent": "#C08A4E",
           "subs": 1,
-          "videos": 4,
-          "views": 105
+          "videos": 5,
+          "views": 142
         },
         {
           "no": "04",
@@ -108,9 +108,9 @@
       "status": "done",
       "accent": "#C08A4E",
       "bullets": [
-        "**20:00** 크리스마스 베이커리 카페 BGM 예약 공개 · 1:00:00 (1920×1080·AAC 192k)",
-        "Winter Bakery Trio · Midnight Sleigh Café · Winter Bell Lo-Fi 3곡 크로스페이드",
-        "채널 4편 · 공개 조회 **105** · 구독 1"
+        "**20:00** Snowy Conservatory Café BGM 예약 공개 · 1:00:00 (1920×1080·AAC 192k)",
+        "Conservatory Christmas Glow · Velvet Holiday Lounge · Snowfall Through Glass 3곡 크로스페이드",
+        "채널 공개 4편 + 오늘 1편 예약 · 공개 조회 **142** · 구독 1"
       ],
       "next": "다음 실행 · 내일 20:00"
     },

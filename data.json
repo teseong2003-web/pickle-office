@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-05",
   "date_label": "2026.12.05 (토)",
-  "updated_at": "11:46",
+  "updated_at": "14:18",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 5일 · 썰 쇼츠 4편 08:00 예약 · NOCTURA 썰 채널 전환 · 오늘 19:00 정규 회차",
+  "subtitle": "12월 5일 · Seoul Snap 24편 14:03 공개 · NOCTURA 썰 채널 전환 · 오늘 20:30 정규 회차",
   "metrics": {
     "as_of": "21:07",
     "title": "실적 한눈에",
@@ -31,7 +31,7 @@
           "name": "Seoul Snap",
           "accent": "#3B82F6",
           "subs": 7,
-          "videos": 22,
+          "videos": 23,
           "views": 16888
         },
         {
@@ -118,10 +118,10 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**23편 '밥그릇은 상에 둔다'** 09:33 공개 · https://youtube.com/shorts/nuMD2JRn01o",
-        "54.2초·44컷·크롭 0.90~1.00(과확대 금지 적용) · 자막 22큐 · 22편 831회(APV 25.2%)"
+        "**24편 '한국은 계산서를 안 가져온다'** 14:03 공개 · https://youtube.com/shorts/l1ROtVp0RDo",
+        "52.9초·44컷·2차 훅 20.5초(타이틀 교체+TABLE OR COUNTER?) · 크롭 0.94~1.00·줌 1.00~1.05 · 자막 30큐 · -15.0 LUFS"
       ],
-      "next": "23편 09:33 공개 → 14:00 회차 준비"
+      "next": "24편 14:03 공개 → 20:30 회차 준비"
     },
     {
       "no": "05",

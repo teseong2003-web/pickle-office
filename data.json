@@ -1,11 +1,11 @@
 {
   "date_iso": "2026-12-05",
   "date_label": "2026.12.05 (토)",
-  "updated_at": "19:00",
+  "updated_at": "19:35",
   "title": "피클 AI 사무실",
   "subtitle": "12월 5일 · 티스토리 22편 발행 · 썰 쇼츠 5편 19:00 공개 · Seoul Snap 24편 14:03 공개",
   "metrics": {
-    "as_of": "19:00",
+    "as_of": "19:35",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 4채널",
@@ -23,8 +23,8 @@
           "name": "Café Nocturne",
           "accent": "#C08A4E",
           "subs": 1,
-          "videos": 5,
-          "views": 143
+          "videos": 6,
+          "views": 146
         },
         {
           "no": "04",
@@ -105,8 +105,8 @@
       "status": "done",
       "accent": "#C08A4E",
       "bullets": [
-        "**20:00** Snowy Conservatory 예약 공개 (1:00:00)",
-        "크리스마스 5일차 · 공개 5편 · 조회 **143**"
+        "**20:00** Alpine Chalet Café 예약 공개 · 1:00:00 · https://youtu.be/UhrBWC4ZCpc",
+        "크리스마스 6일차 · 공개 5편 + 예약 1편 · 조회 **146** · 구독 1"
       ],
       "next": "다음 실행 · 내일 20:00"
     },

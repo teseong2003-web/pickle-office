@@ -1,7 +1,7 @@
 {
   "date_iso": "2026-12-06",
   "date_label": "2026.12.06 (일)",
-  "updated_at": "18:42",
+  "updated_at": "19:40",
   "title": "피클 AI 사무실",
   "subtitle": "12월 6일 · K-Twist 18편 19:08 공개 · Seoul Snap 27편 · 썰 쇼츠 7편",
   "metrics": {
@@ -23,8 +23,8 @@
           "name": "Café Nocturne",
           "accent": "#C08A4E",
           "subs": 1,
-          "videos": 6,
-          "views": 148
+          "videos": 7,
+          "views": 155
         },
         {
           "no": "04",
@@ -104,8 +104,8 @@
       "status": "done",
       "accent": "#C08A4E",
       "bullets": [
-        "**20:00** Alpine Chalet Café 예약 공개 · 1:00:00 · https://youtu.be/UhrBWC4ZCpc",
-        "크리스마스 6일차 · 공개 6편 · 조회 **148** · 구독 1"
+        "**20:00** Midnight Velvet Café 예약 공개 · 1:00:00 · https://youtu.be/Adn08iNdIbc",
+        "크리스마스 7일차 · 에메랄드 벨벳 라운지 + 눈 덮인 자갈길 · 곡 3곡(2:46/2:58/2:58) · 공개 7편 · 조회 **155** · 구독 1"
       ],
       "next": "다음 실행 · 내일 20:00"
     },

@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-06",
   "date_label": "2026.12.06 (일)",
-  "updated_at": "10:45",
+  "updated_at": "11:12",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 6일 · 서울스냅 3편 완주 · 썰 7편 · K-Twist 18편 · 티스토리 2편",
+  "subtitle": "12월 7일 · Human Cues 첫 편 11:30 예약 · 서울스냅·썰·K-Twist 가동 중",
   "metrics": {
     "as_of": "21:03",
     "title": "실적 한눈에",
@@ -20,11 +20,11 @@
         },
         {
           "no": "03",
-          "name": "Café Nocturne",
-          "accent": "#C08A4E",
+          "name": "Human Cues",
+          "accent": "#9B5DE5",
           "subs": 1,
-          "videos": 7,
-          "views": 152
+          "videos": 1,
+          "views": 0
         },
         {
           "no": "04",
@@ -79,7 +79,8 @@
     "notes": [
       "콘텐츠 5채널 정상 가동 · Seoul Snap **28편** 20:30 · 썰 쇼츠 7편 19:00",
       "K-Twist **18편** 19:08 · 티스토리 2편(10:39·18:36) · 오늘 콘텐츠 **8편** 발행",
-      "네이버페이만 2단계 인증에 막힘 · 쿠팡 특가는 **일시정지** 유지"
+      "네이버페이만 2단계 인증에 막힘 · 쿠팡 특가는 **일시정지** 유지",
+      "Café Nocturne → **Human Cues** 전환 · ep01 11:30 예약 공개"
     ]
   },
   "teams": [
@@ -98,16 +99,17 @@
     },
     {
       "no": "03",
-      "name": "Café Nocturne 팀",
-      "role": "1시간 카페 BGM · 매일 20:00",
+      "name": "Human Cues 팀",
+      "role": "해외 심리·인간관계 팩트 쇼츠 · 매일 11:30",
       "avatar": "assets/cafe.webp",
       "status": "done",
-      "accent": "#C08A4E",
+      "accent": "#9B5DE5",
       "bullets": [
-        "**20:00** Midnight Velvet Café 7일차 공개 · 1:00:00 · https://youtu.be/Adn08iNdIbc",
-        "공개 7편 조회 **152** · 구독 1 · 이번 주 신규 조회 0~1로 노출 정체"
+        "**ep01 예약 완료** 「4 Signs Someone Likes You More Than They Say」 · 28.8초 · **11:30** 공개 예약",
+        "https://youtube.com/shorts/YuC6bIoHQBc · 스톡 6클립·내레이션·자체 BGM · AI 사용=아니요",
+        "공개 편 0(예약 1) · 구독 1 · 첫 회차 검수 완료(프레임 시트 확인)"
       ],
-      "next": "다음 실행 · 내일 20:00"
+      "next": "다음 실행 · 내일 11:30"
     },
     {
       "no": "04",

@@ -57,6 +57,7 @@ AVATAR_MAP = {
     "avatar-06-coupang.png": "assets/coupang.webp",
     "avatar-07-naverpay.png": "assets/naverpay.webp",
     "avatar-08-ktwist.png": "assets/ktwist.webp",
+    "avatar-09-ossak.png": "assets/ossak.webp",
 }
 
 

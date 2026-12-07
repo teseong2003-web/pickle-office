@@ -1,7 +1,7 @@
 {
   "date_iso": "2026-12-06",
   "date_label": "2026.12.06 (일)",
-  "updated_at": "11:12",
+  "updated_at": "11:32",
   "title": "피클 AI 사무실",
   "subtitle": "12월 7일 · Human Cues 첫 편 11:30 예약 · 서울스냅·썰·K-Twist 가동 중",
   "metrics": {
@@ -105,9 +105,9 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep01 예약 완료** 「4 Signs Someone Likes You More Than They Say」 · 28.8초 · **11:30** 공개 예약",
+        "**ep01 공개 완료** 「4 Signs Someone Likes You More Than They Say」 · 28.8초 · **11:30** 공개 확인",
         "https://youtube.com/shorts/YuC6bIoHQBc · 스톡 6클립·내레이션·자체 BGM · AI 사용=아니요",
-        "공개 편 0(예약 1) · 구독 1 · 첫 회차 검수 완료(프레임 시트 확인)"
+        "공개 1 · 구독 1 · https://youtube.com/shorts/YuC6bIoHQBc"
       ],
       "next": "다음 실행 · 내일 11:30"
     },

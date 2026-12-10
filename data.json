@@ -1,7 +1,7 @@
 {
   "date_iso": "2026-12-10",
-  "date_label": "2026-12-10 11:20",
-  "updated_at": "2026-12-10T11:20:00+09:00",
+  "date_label": "2026-12-10 11:33",
+  "updated_at": "2026-12-10T11:33:00+09:00",
   "title": "피클 AI 사무실",
   "subtitle": "12월 10일 · 롱폼 A조 — Human Cues 단일 주제 심리 에세이 19:57 공개 · 나머지 4팀은 12/9 21:12 실측값",
   "metrics": {
@@ -89,7 +89,7 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep04 「4 Signs Someone Is Lying — Watch the Hands, Not the Mouth」 11:30 예약 등록** · 28.3초 · 첫 1.34초에 컷 전환",
+        "**ep04 「4 Signs Someone Is Lying — Watch the Hands, Not the Mouth」 11:30 공개 완료** · 28.3초 · 첫 1.34초에 컷 전환 (youtu.be/ZbR3owYZt50)",
         "ep03 24h **1,064회**·ep02 24h **1,096회** (12/10 11:05 API 실측, ep02는 78회→1,096회로 노출 회복)",
         "실측(11:05) 구독 **4** · 공개 영상 4편 · 누적 조회 **약 4,600회** (ep03 1,064·ep02 1,096·ep01 1,230+·롱폼 포함)"
       ],

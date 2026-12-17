@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-17",
   "date_label": "12/17",
-  "updated_at": "2026-12-17T11:22:00+09:00",
+  "updated_at": "2026-12-17T11:31:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 17일 · Human Cues ep11 예약(11:30) · ep10 계속 시청함 48.9% 달성",
+  "subtitle": "12월 17일 · Human Cues ep11 11:30 공개 완료 · ep10 계속 시청함 48.9% 달성",
   "metrics": {
     "as_of": "12/16 21:05 · YouTube Data API 실측(공개 영상 조회 합)",
     "title": "실적 한눈에",
@@ -89,7 +89,7 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep11 「People Who Get Along With Everyone…」 11:30 예약 공개** (67초 · 2D 그래픽 전환)",
+        "**ep11 「People Who Get Along With Everyone…」 11:30 공개 완료** (67초 · 2D 그래픽 전환)",
         "ep10 +23.5h **90회** · 계속 시청함 **48.9%** — 목표 35% 초과(ep09 23.8%의 2배) · 미국 97%",
         "ep11 실사 0컷 · 파이썬 2D 캐릭터/타이포 렌더 · 누적 7,077회 · 구독 7 · 공개 14편"
       ],

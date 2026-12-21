@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-21",
   "date_label": "12/21",
-  "updated_at": "2026-12-21T21:10:00+09:00",
+  "updated_at": "2026-12-21T23:02:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 21일 · 쇼츠 4편 정시 공개 · Human Cues ep15 9.5h 741회 반등",
+  "subtitle": "12월 21일 · 쇼츠 4편 정시 공개 · 밤 11시 Human Cues 롱폼 6편 · 누적 61,735회",
   "metrics": {
     "as_of": "12/21 21:05 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -62,7 +62,8 @@
     "status": "done",
     "tagline": "전체 지휘 · 일감 배분 · 결과 검수",
     "notes": [
-      "쇼츠 **4편 정시 공개** — Human Cues ep15 **741회·좋아요 23**·Seoul Snap 43편·사이다 썰 22편·오싹실화 15편",
+      "쇼츠 **4편 정시 공개** — Human Cues ep15 **741회**·좋아요 23·Seoul Snap 43편·사이다 썰 22편·오싹실화 15편",
+      "밤 11시 **Human Cues 롱폼 6편** 「Carl Jung: Why Solitude Quietly Rewires Your Mind」 32:53 정시 공개",
       "구독 **49**(0) · 공개 **120**(+5) · 누적 **61,735**(+2,122) · 비트겟 **+18.0%**"
     ]
   },
@@ -89,11 +90,11 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep15 「Everyone Needs A 2 A.M. Friend」 11:30 공개** — 54.8초 · 2D",
-        "9.5h **741회**·좋아요 **23**·댓글 1 — ~100회 천장 뚫고 최고 반응",
-        "ep14 24h 102회·좋아요 1 · 누적 **8,253**(+862) · 구독 **8** · 공개 20편"
+        "**롱폼 6편 「Carl Jung: Why Solitude Quietly Rewires Your Mind」 23:00 정시 공개** — 32:53 · 고독 8챕터",
+        "**ep15 「Everyone Needs A 2 A.M. Friend」 11:30 공개** — 54.8초 · 9.5h **741회**·좋아요 **23**",
+        "ep14 24h 102회 · 누적 **8,253**(+862) · 구독 **8** · 공개 20편 → 롱폼 6편으로 21편"
       ],
-      "next": "12/22 11:30 ep16 · 12/21 23:00 롱폼"
+      "next": "12/22 11:30 ep16"
     },
     {
       "no": "04",

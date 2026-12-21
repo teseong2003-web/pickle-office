@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-21",
   "date_label": "12/21",
-  "updated_at": "2026-12-21T11:17:00+09:00",
+  "updated_at": "2026-12-21T11:32:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 21일 · Human Cues ep15 11:30 정시 공개",
+  "subtitle": "12월 21일 · Human Cues ep15 「Everyone Needs A 2 A.M. Friend」 11:30 정시 공개",
   "metrics": {
     "as_of": "12/20 21:03 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -23,8 +23,8 @@
           "name": "Human Cues",
           "accent": "#9B5DE5",
           "subs": 8,
-          "videos": 19,
-          "views": 7391
+          "videos": 20,
+          "views": 7410
         },
         {
           "no": "04",
@@ -91,9 +91,9 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep15 「Everyone Needs A 2 A.M. Friend」 11:30 공개** — '이름 붙인 관계 개념'형 · 54.8초 · 2D",
-        "ep14 24h **102회**·좋아요 1·댓글 0 (API 실측) · ep13 84회·ep12 103회 — ~100회 천장 유지",
-        "누적 **7,410** · 구독 **8** · 공개 19편 → ep15 공개 시 20편"
+        "**ep15 「Everyone Needs A 2 A.M. Friend」 11:30 공개 완료** — '이름 붙인 관계 개념'형 · 54.8초 · 2D",
+        "ep14 24h **102회**·좋아요 1·댓글 0 (API 실측) · ep13 84회·ep12 103회 — ~100회 천장",
+        "누적 **7,410** · 구독 **8** · 공개 **20편**(+1) · 11:30:13 공개 확인"
       ],
       "next": "12/22 11:30 ep16 · 12/21 23:00 롱폼"
     },

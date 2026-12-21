@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-21",
   "date_label": "12/21",
-  "updated_at": "2026-12-21T11:32:00+09:00",
+  "updated_at": "2026-12-21T14:00:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 21일 · Human Cues ep15 「Everyone Needs A 2 A.M. Friend」 11:30 정시 공개",
+  "subtitle": "12월 21일 · Seoul Snap 43편 「5 Levels of \"Thank You\" in Korean」 14:00 정시 공개",
   "metrics": {
     "as_of": "12/20 21:03 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -31,8 +31,8 @@
           "name": "Seoul Snap",
           "accent": "#3B82F6",
           "subs": 10,
-          "videos": 47,
-          "views": 30093
+          "videos": 48,
+          "views": 30624
         },
         {
           "no": "08",
@@ -105,11 +105,11 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**42편 「What's Your Korean Name? (Boy Version)」 14:00 정시 공개** — 18초",
-        "ep42 7h **650회**·댓글 1 · ep41 +23.5h **1,048회**·APV **92%**·계속 시청함 28.4%",
-        "누적 **30,093**(+750) · 구독 **10** · 공개 47편(쇼츠 42+롱폼 5) · 정시 10회 연속"
+        "**43편 「5 Levels of \"Thank You\" in Korean」 14:00 정시 공개** — 감사합니다 5단계 학습형 · 16.5초 · https://youtube.com/shorts/_QPa09O0dF0",
+        "ep42 +24.5h **939회**(스튜디오 982회·APV 91.5%)·댓글 1 · ep41 +48.5h **1,262회**·좋아요 11·댓글 2",
+        "누적 **30,624** · 구독 **10** · 공개 48편(쇼츠 43+롱폼 5) · 정시 11회 연속"
       ],
-      "next": "12/21 14:00 43편(한국어 한 문장 5단계 학습형 후보)"
+      "next": "12/22 14:00 44편(K-Food Trip식 한국 일상 물건 1개 + 반직관 제목 20~25초 그래픽 애니 후보)"
     },
     {
       "no": "08",

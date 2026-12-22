@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-22",
   "date_label": "12/22",
-  "updated_at": "2026-12-22T11:33:00+09:00",
+  "updated_at": "2026-12-22T14:00:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 22일 · Human Cues ep16 「Everyone Needs A Low-Maintenance Friend」 11:30 정시 공개",
+  "subtitle": "12월 22일 · Seoul Snap ep44 「What's Your Korean Soul Food?」 14:00 정시 공개",
   "metrics": {
     "as_of": "12/21 21:05 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -30,9 +30,9 @@
           "no": "04",
           "name": "Seoul Snap",
           "accent": "#3B82F6",
-          "subs": 10,
-          "videos": 48,
-          "views": 30872
+          "subs": 11,
+          "videos": 49,
+          "views": 30962
         },
         {
           "no": "08",
@@ -104,11 +104,11 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**43편 「5 Levels of \"Thank You\" in Korean」 14:00 정시 공개** — 16.5초",
-        "7h **22회** · ep42 1,122회 · ep41 1,272회 · 세로 썸네일 교체 완료",
-        "누적 **30,872**(+779) · 구독 **10** · 공개 48편(쇼츠 43+롱폼 5)"
+        "**44편 「What's Your Korean Soul Food?」 14:00 정시 공개** — 18초 0-입력 참여형 카드(생월→소울푸드 12 · 생년 끝자리→음료 10)",
+        "ep43 실측 47회·계속 시청함 9.3%·유효 5 → 참여형 복귀 / ep42 1,139회·ep41 1,298회",
+        "누적 **30,962** · 구독 **11** · 공개 **49편** · 관련 동영상 롱폼5 연결 · 세로 썸네일 유사도 0.215(audit 0쌍)"
       ],
-      "next": "12/22 14:00 44편(K-Food식 한국 물건 1개)"
+      "next": "12/23 14:00 45편(참여형 새 표 또는 포맷 교대)"
     },
     {
       "no": "08",

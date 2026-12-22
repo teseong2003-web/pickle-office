@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-22",
   "date_label": "12/22",
-  "updated_at": "2026-12-22T11:26:00+09:00",
+  "updated_at": "2026-12-22T11:33:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 22일 · Human Cues ep16 11:30 정시 공개",
+  "subtitle": "12월 22일 · Human Cues ep16 「Everyone Needs A Low-Maintenance Friend」 11:30 정시 공개",
   "metrics": {
     "as_of": "12/21 21:05 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -23,8 +23,8 @@
           "name": "Human Cues",
           "accent": "#9B5DE5",
           "subs": 8,
-          "videos": 20,
-          "views": 8253
+          "videos": 22,
+          "views": 8494
         },
         {
           "no": "04",
@@ -90,9 +90,9 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep16 「Everyone Needs A Low-Maintenance Friend」 11:30 공개 예정** — 첫 1.5초 '상황 컷' 단일 변수 · 54.4초 · 2D",
+        "**ep16 「Everyone Needs A Low-Maintenance Friend」 11:30 공개 완료** — 첫 1.5초 '상황 컷' 단일 변수 · 54.4초 · 2D",
         "**ep15 24h 972회**·좋아요 23·댓글 1 (계속 시청함 54.8%·평균 시청 지속 0:21) — ~100회 천장 뚫고 반등",
-        "롱폼 6편 4회 · 누적 **8,492** · 구독 **8** · 공개 21편 → ep16 공개 시 22편"
+        "누적 **8,494** · 구독 **8** · 공개 **22편**(+1) · 11:30:40 공개 확인"
       ],
       "next": "12/23 11:30 ep17"
     },

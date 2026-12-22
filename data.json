@@ -1,9 +1,9 @@
 {
-  "date_iso": "2026-12-21",
-  "date_label": "12/21",
-  "updated_at": "2026-12-21T23:02:00+09:00",
+  "date_iso": "2026-12-22",
+  "date_label": "12/22",
+  "updated_at": "2026-12-22T11:26:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 21일 · 쇼츠 4편 정시 공개 · 밤 11시 Human Cues 롱폼 6편 · 누적 61,735회",
+  "subtitle": "12월 22일 · Human Cues ep16 11:30 정시 공개",
   "metrics": {
     "as_of": "12/21 21:05 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -90,11 +90,11 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**롱폼 6편 「Carl Jung: Why Solitude Quietly Rewires Your Mind」 23:00 정시 공개** — 32:53 · 고독 8챕터",
-        "**ep15 「Everyone Needs A 2 A.M. Friend」 11:30 공개** — 54.8초 · 9.5h **741회**·좋아요 **23**",
-        "ep14 24h 102회 · 누적 **8,253**(+862) · 구독 **8** · 공개 20편 → 롱폼 6편으로 21편"
+        "**ep16 「Everyone Needs A Low-Maintenance Friend」 11:30 공개 예정** — 첫 1.5초 '상황 컷' 단일 변수 · 54.4초 · 2D",
+        "**ep15 24h 972회**·좋아요 23·댓글 1 (계속 시청함 54.8%·평균 시청 지속 0:21) — ~100회 천장 뚫고 반등",
+        "롱폼 6편 4회 · 누적 **8,492** · 구독 **8** · 공개 21편 → ep16 공개 시 22편"
       ],
-      "next": "12/22 11:30 ep16"
+      "next": "12/23 11:30 ep17"
     },
     {
       "no": "04",

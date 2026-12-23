@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-23",
   "date_label": "12/23",
-  "updated_at": "2026-12-23T11:33:00+09:00",
+  "updated_at": "2026-12-23T14:00:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 23일 · Human Cues ep17 「3 Things Someone Does When They Secretly Trust You」 11:30 정시 공개",
+  "subtitle": "12월 23일 · Seoul Snap ep45 「What's Your Seoul Neighborhood?」 14:00 정시 공개",
   "metrics": {
     "as_of": "12/22 21:00 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -31,8 +31,8 @@
           "name": "Seoul Snap",
           "accent": "#3B82F6",
           "subs": 11,
-          "videos": 49,
-          "views": 31114
+          "videos": 50,
+          "views": 31266
         },
         {
           "no": "08",
@@ -104,11 +104,11 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**44편 「What's Your Korean Soul Food?」 14:00 정시 공개** — 참여형 카드(생월·끝자리)",
-        "21:00 44편 **86회**·좋아요 2 · ep43 48회(계속 시청함 9.3%) → 참여형 복귀 · ep42 1,147회",
-        "누적 **31,114**(+242) · 구독 **11**(+1) · 공개 49편(쇼츠 44+롱폼 5) · 정시 12회 연속"
+        "**45편 「What's Your Seoul Neighborhood?」 14:00 정시 공개** — 참여형 카드 2탄(생월→서울 동네 12·끝자리→머스트두 10)",
+        "ep44 +23.5h **210회** · 유효 38(18.1%) · 계속 시청함 18.4% · 좋아요 2 · 미국 65% · ep43 52회",
+        "누적 **31,266** (+152) · 구독 11 · 공개 50편(쇼츠 45+롱폼 5) · 정시 13회 연속"
       ],
-      "next": "12/23 14:00 45편"
+      "next": "12/24 14:00 46편 (다른 포맷 교대 — 참여형 3연속 금지)"
     },
     {
       "no": "08",

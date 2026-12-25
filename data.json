@@ -1,9 +1,9 @@
 {
   "date_iso": "2026-12-25",
   "date_label": "12/25",
-  "updated_at": "2026-12-25T21:05:00+09:00",
+  "updated_at": "2026-12-25T23:00:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "4채널 정시 공개 · 기프티콘 24건 · 비트겟 +24.67%",
+  "subtitle": "4채널 정시 공개 · 기프티콘 24건 · 비트겟 +24.67% · Human Cues 롱폼 7편",
   "metrics": {
     "as_of": "12/25 21:05 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -23,7 +23,7 @@
           "name": "Human Cues",
           "accent": "#9B5DE5",
           "subs": 8,
-          "videos": 25,
+          "videos": 26,
           "views": 9967
         },
         {
@@ -64,7 +64,8 @@
     "notes": [
       "활성 **4채널 정시 공개** — ep19 · ep47 · 사이다 26편 · 오싹 19편",
       "기프티콘 응모 **2차 24건**(누적 44) · 비트겟 **+98.67 USDT(+24.67%)**",
-      "5채널 구독 **56**(+1) · 누적 **66,081**(+1,356) · 공개 140편(+8)"
+      "5채널 구독 **56**(+1) · 누적 **66,081**(+1,356) · 공개 140편(+8)",
+      "Human Cues 롱폼 7편 「What Always Being the Strong One Does to Your Mind — Carl Jung」 23:00 정시 공개 (33:52)"
     ]
   },
   "teams": [
@@ -90,6 +91,7 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
+        "**롱폼 7편 「What Always Being the Strong One Does to Your Mind — Carl Jung」 23:00 정시 공개** — 33:52 · 441MB · Sulafat 원속도 · 챕터 7개·출처 11 · -14.0 LUFS · https://youtu.be/Faqc4WV8YPA",
         "**ep19 「Secretly Miss You」 11:30 정시 공개** — 54.2초 · Sulafat · 댓글 미끼 CTA",
         "ep19 9.5h **314회·좋아요 8** · ep18 24h 132회(현재 141) · 계속 시청함 49.0%",
         "누적 **9,967**(+452) · 구독 8 · 공개 25 · 관련 동영상 미연결(ep18·19)"

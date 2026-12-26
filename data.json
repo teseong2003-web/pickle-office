@@ -1,7 +1,7 @@
 {
   "date_iso": "2026-12-25",
   "date_label": "12/25",
-  "updated_at": "2026-12-26T11:12:00+09:00",
+  "updated_at": "2026-12-26T11:31:00+09:00",
   "title": "피클 AI 사무실",
   "subtitle": "4채널 정시 공개 · 기프티콘 24건 · 비트겟 +24.67% · Human Cues 롱폼 7편",
   "metrics": {
@@ -91,9 +91,9 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep20 「Actually Respect You」 예약 업로드 완료** — 54.1초 · Sulafat 원속도 · 단일 변수 '0초 관계 자기데이터 질문(how many people actually respect you?)' · 11:30 공개 예정",
-        "ep19 +23.7h **461회(Studio)·좋아요 9·댓글 1** · 계속 시청함 59.8% · 평균 0:21 · 미국 91%",
-        "누적 **9,968** · 구독 8 · 공개 **26** · 관련 동영상 롱폼 7편 목록 비어 미연결(ep20·19·18 재시도 실패)"
+        "**ep20 「Actually Respect You」 11:30 정시 공개 완료** — 54.1초 · Sulafat 원속도 · 단일 변수 '0초 관계 자기데이터 질문(how many people actually respect you?)' · https://youtube.com/shorts/5tgb1mgaLLA",
+        "ep19 +23.7h **461회(Studio)·좋아요 9·댓글 1** · 계속 시청함 59.8% · 평균 0:21 · 미국 91% (ep17 795·61.0% 대비 낮음)",
+        "누적 **9,968** · 구독 8 · 공개 **26**(+1) · 관련 동영상 롱폼 7편 목록 비어 미연결(ep20·19·18 재시도 실패)"
       ],
       "next": "12/27 11:30 ep21 (ep20 24h 실측: 0초 자기데이터 질문 효과)"
     },

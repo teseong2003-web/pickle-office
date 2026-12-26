@@ -78,6 +78,26 @@ def map_avatars(node):
 
 BAD_KEYS = {"email", "mail", "password", "pw", "phone", "tel", "account"}
 
+# 공개 사이트 금지: 거래소·금액·수익률·전략·모의/실계좌 관련 표현
+TRADING_WORDS = ["비트겟", "bitget", "USDT", "가상매매", "모의투자", "실현 손익",
+                 "수익률", "복리", "익절", "손절"]
+
+
+def find_trading_leaks(node, path="data"):
+    out = []
+    if isinstance(node, str):
+        low = node.lower()
+        for w in TRADING_WORDS:
+            if w.lower() in low:
+                out.append(f"{path}: '{w}' 포함")
+    elif isinstance(node, list):
+        for i, v in enumerate(node):
+            out += find_trading_leaks(v, f"{path}[{i}]")
+    elif isinstance(node, dict):
+        for k, v in node.items():
+            out += find_trading_leaks(v, f"{path}.{k}")
+    return out
+
 
 def find_leaks(node, path="data"):
     out = []
@@ -101,7 +121,7 @@ def main() -> int:
     # 사이트에 필요 없는 필드는 버린다.
     out.pop("footer", None)
 
-    leaks = find_leaks(out)
+    leaks = find_leaks(out) + find_trading_leaks(out)
     if leaks:
         print("민감정보가 남아 있어 중단합니다:", file=sys.stderr)
         for line in leaks:

@@ -1,7 +1,7 @@
 {
   "date_iso": "2026-12-26",
   "date_label": "12/26",
-  "updated_at": "2026-12-27T11:24:00+09:00",
+  "updated_at": "2026-12-27T11:31:00+09:00",
   "title": "피클 AI 사무실",
   "subtitle": "12월 26일 · 4채널 정시 공개 · Human Cues ep20 9.5h 887회 · 5채널 누적 67,587 · 오싹실화 롱폼 8편 23:00 정시 공개",
   "metrics": {
@@ -91,9 +91,9 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep21 「Oldest Friend」 예약 업로드 완료** — 53.2초 · Sulafat 원속도 · 단일 변수 '개방형 기간 질문(How many years have you known your oldest friend?)' · 11:30 공개 예정",
-        "ep20 +23.5h **967회(API)·좋아요 28·댓글 1** — ep19 같은 시점 422회 대비 2.3배 · Studio 지표는 터널 오류로 미확인",
-        "누적 **11,239** · 구독 8 · 공개 **27** · 관련 동영상 롱폼 7편 미연결(Studio 터널 오류)"
+        "**ep21 「Oldest Friend」 11:30 정시 공개 완료** — 53.2초 · Sulafat 원속도 · 단일 변수 '개방형 기간 질문(How many years have you known your oldest friend?)' · https://youtube.com/shorts/sPKsilc86u4",
+        "ep20 24h **1,032회(API)·좋아요 28·댓글 1** — ep19 같은 시점 422회 대비 약 2.4배 · Studio 지표 터널 오류로 미확인",
+        "누적 **11,259** · 구독 8 · 공개 **28**(+1) · 관련 동영상 롱폼 7편 미연결(Studio 터널 오류)"
       ],
       "next": "12/28 11:30 ep22 (ep21 24h 실측: 개방형 기간 질문 효과)"
     },

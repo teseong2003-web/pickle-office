@@ -1,9 +1,9 @@
 {
-  "date_iso": "2026-12-27",
-  "date_label": "12/27",
-  "updated_at": "2026-12-28T11:31:00+09:00",
+  "date_iso": "2026-12-28",
+  "date_label": "12/28",
+  "updated_at": "2026-12-28T14:00:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 27일(일) 밤 결산 · 정규 4채널 정시 공개 완료 · 5채널 누적 69,603 (+2,016) · Seoul Snap 롱폼 7편 공개",
+  "subtitle": "12월 28일(월) · Seoul Snap ep50 「Seoul at 2 PM | Cafe Alone」 14:00 정시 공개 · 5채널 누적 70,414 (+811)",
   "metrics": {
     "as_of": "12/27 21:04 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -31,8 +31,8 @@
           "name": "Seoul Snap",
           "accent": "#3B82F6",
           "subs": 13,
-          "videos": 56,
-          "views": 33511
+          "videos": 57,
+          "views": 33736
         },
         {
           "no": "08",
@@ -50,7 +50,8 @@
           "videos": 28,
           "views": 10098
         }
-      ]
+      ],
+      "note": "12/28 14:00 실측 · Seoul Snap 공개 +1편(56→57) · 구독 13 유지"
     },
     "note": "12/27 21:04 실측 · 어제 대비 구독 +1(58) · 공개 +8편(155) · 누적 +2,016회(69,603)"
   },
@@ -104,12 +105,12 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**롱폼 7편 「Living in Seoul: K-Drama Seoul vs Real Seoul」 23:00 정시 공개** — 23:59 · 387MB · Aoede 원속도 · 대비형 11챕터 · -14.0 LUFS · https://youtu.be/NLvKF8qyYV4",
-        "**ep49 「Seoul at 8 AM」 14:00 정시 공개** — 17회 연속",
-        "ep48 **209회**(부진) · ep49 75회 · 23:00 롱폼 7편 공개",
-        "구독 13 · 공개 56 · 누적 **33,511**"
+        "**ep50 「Seoul at 2 PM | Cafe Alone」 14:00 정시 공개** — 18회 연속 · 53.10초 · -14.3 LUFS · https://youtu.be/Fmv_ZIF4LjY",
+        "0초 경험형 문화 대비 1문장(\"Where I'm from, one coffee means you leave.\") → 2차 훅 19.9초 「NOT THE COFFEE / THE CHAIR」 · 증거 카드 2장(107,055·2024 KOSIS / 405 CUPS·2023 EUROMONITOR)",
+        "ep49 **168회**(+7h 75 → +23.4h 168, 부진) · ep48 246회 · ep46 1,055회 · 롱폼 7편 **79회**(+13.5h)",
+        "구독 13 · 공개 57 · 누적 **33,736**"
       ],
-      "next": "12/28 23:00 사이다 썰 롱폼 · 12/28 14:00 ep50"
+      "next": "12/29 14:00 ep51 · 12/28 23:00 사이다 썰 롱폼"
     },
     {
       "no": "08",

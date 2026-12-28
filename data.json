@@ -3,7 +3,7 @@
   "date_label": "12/28",
   "updated_at": "2026-12-28T14:00:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 28일(월) · Seoul Snap ep50 「Seoul at 2 PM | Cafe Alone」 14:00 정시 공개 · 5채널 누적 70,414 (+811)",
+  "subtitle": "12월 28일(월) · Seoul Snap ep50 「Seoul at 2 PM | Cafe Alone」 14:00 정시 공개 · 5채널 누적 70,044 (+441)",
   "metrics": {
     "as_of": "12/27 21:04 YouTube Data API 실측 (5채널)",
     "title": "실적 한눈에",
@@ -16,15 +16,15 @@
           "accent": "#6C5CE7",
           "subs": 10,
           "videos": 35,
-          "views": 14426
+          "views": 14425
         },
         {
           "no": "03",
           "name": "Human Cues",
           "accent": "#9B5DE5",
           "subs": 8,
-          "videos": 28,
-          "views": 11356
+          "videos": 29,
+          "views": 11268
         },
         {
           "no": "04",
@@ -48,10 +48,10 @@
           "accent": "#E63946",
           "subs": 13,
           "videos": 28,
-          "views": 10098
+          "views": 10403
         }
       ],
-      "note": "12/28 14:00 실측 · Seoul Snap 공개 +1편(56→57) · 구독 13 유지"
+      "note": "12/28 14:00 실측 · 5채널 구독 58 · 공개 157편 · 누적 70,044 (달빛 수면 이야기는 12/27 값 유지)"
     },
     "note": "12/27 21:04 실측 · 어제 대비 구독 +1(58) · 공개 +8편(155) · 누적 +2,016회(69,603)"
   },

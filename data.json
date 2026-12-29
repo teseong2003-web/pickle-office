@@ -1,11 +1,11 @@
 {
   "date_iso": "2026-12-29",
   "date_label": "12/29",
-  "updated_at": "2026-12-29T13:43:00+09:00",
+  "updated_at": "2026-12-29T14:01:00+09:00",
   "title": "피클 AI 사무실",
-  "subtitle": "12월 29일(화) · Seoul Snap ep51 「Seoul at 10 PM | Laundry Night」 14:00 정시 공개 예정 · 5채널 누적 72,447",
+  "subtitle": "12월 29일(화) · Seoul Snap ep51 「Seoul at 10 PM | Laundry Night」 14:00 정시 공개 · 5채널 누적 72,691 (+1,844)",
   "metrics": {
-    "as_of": "12/29 13:41 YouTube Data API 실측 (5채널 · 달빛 수면 이야기는 12/28 값 유지)",
+    "as_of": "12/29 14:01 YouTube Data API 실측 (5채널 · 달빛 수면 이야기는 12/28 값 유지)",
     "title": "실적 한눈에",
     "youtube": {
       "label": "유튜브 5채널",
@@ -31,7 +31,7 @@
           "name": "Seoul Snap",
           "accent": "#3B82F6",
           "subs": 16,
-          "videos": 57,
+          "videos": 58,
           "views": 35560
         },
         {
@@ -48,10 +48,10 @@
           "accent": "#E63946",
           "subs": 13,
           "videos": 29,
-          "views": 10480
+          "views": 10742
         }
       ],
-      "note": "12/29 13:41 실측 · 5채널 구독 65 · 공개 163편 · 누적 72,447 (+1,600)"
+      "note": "12/29 14:01 실측 · 5채널 구독 65 · 공개 164편 · 누적 72,691 (+1,844)"
     },
     "note": "12/28 21:07 실측 · 어제 대비 구독 +4(62) · 공개 +7편(161) · 누적 +1,244회(70,847)"
   },
@@ -106,10 +106,10 @@
       "status": "done",
       "accent": "#3B82F6",
       "bullets": [
-        "**ep51 「Seoul at 10 PM | Laundry Night」 14:00 정시 예약 업로드 완료** — 53.23초 · -14.3 LUFS · https://youtu.be/Ii3TXCUI3z8",
+        "**ep51 「Seoul at 10 PM | Laundry Night」 14:00 정시 공개** — 19회 연속 · 53.23초 · -14.3 LUFS · https://youtu.be/Ii3TXCUI3z8",
         "첫 문장 변수 \"This machine knows everything I wore this week.\" → 2차 훅 20.9초 「NOT CLEAN CLOTHES / NEAR PEOPLE」 · 카드 2장(5,000·2026 SEMAS / 34,334 > 17,905·MOIS)",
         "ep50 **42회**(+23.4h, 부진) · ep49 226회 · ep48 255회 · ep46 1,061회 · 롱폼 7편 **1,881회**·♥13",
-        "구독 16 · 공개 57 · 누적 **35,560**"
+        "구독 16 · 공개 58 · 누적 **35,560**"
       ],
       "next": "12/30 14:00 ep52 · 롱폼 7편 추세 확인"
     },

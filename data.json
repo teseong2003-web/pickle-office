@@ -1,7 +1,7 @@
 {
   "date_iso": "2026-12-31",
   "date_label": "12/31",
-  "updated_at": "2027-01-01T11:06:00+09:00",
+  "updated_at": "2027-01-01T11:31:00+09:00",
   "title": "피클 AI 사무실",
   "subtitle": "12월 31일(목) · 4채널 정시 공개 완료 · 5채널 누적 77,575 (+1,449) · Seoul Snap 롱폼 8편 공개",
   "metrics": {
@@ -91,11 +91,11 @@
       "status": "done",
       "accent": "#9B5DE5",
       "bullets": [
-        "**ep26 「Why One Awkward Moment Still Haunts You at Night」 예약 업로드 완료** — 54.4초 · Sulafat 원속도 · 소재 교체 '스포트라이트 효과(SPOTLIGHT EFFECT)' 단일 개념 3층 심화 · 11:30 공개 예정",
-        "ep25 +23.5h **33회(API·Studio 동일)·좋아요 2** · Studio 계속 시청함 40.5%·순 시청자 9·시청 시간 0.1h·Shorts 피드 81% → **노출 100회 미만 판정 불가** (07:40 31회 → 10:59 33회)",
-        "구독 11 · 공개 33 · 누적 **12,495**(+20) · 롱폼 8편 3회 · **관련 동영상 롱폼 8편 `lYNf46gyo-A` 연결 완료**(ep18~25 미연결 이후 첫 성공)"
+        "**ep26 「Why One Awkward Moment Still Haunts You at Night」 11:30 정시 공개 완료** — 54.4초 · Sulafat 원속도 · '스포트라이트 효과(SPOTLIGHT EFFECT)' · https://youtube.com/shorts/w_sxOjrEFqY",
+        "ep25 +23.5h **33회·좋아요 2** · Studio 계속 시청함 40.5%·순 시청자 9·시청 시간 0.1h·Shorts 피드 81% → **노출 100회 미만 판정 불가** · ep24 24h 243회·♥6",
+        "구독 11 · 공개 34(+1) · 누적 12,495 · 롱폼 8편 3회 · 관련 동영상 롱폼 8편 `lYNf46gyo-A` 연결 완료"
       ],
-      "next": "1/1 11:30 ep26 공개 → 1/2 11:30 ep26 24h 판정 (피드 노출 100회 미만이면 판정 불가)"
+      "next": "1/2 11:30 ep26 24h 판정 (피드 노출 100회 미만이면 판정 불가·2회 연속이면 콘텐츠 실험 중단 후 노출 원인 점검)"
     },
     {
       "no": "04",
